@@ -1,0 +1,337 @@
+<!DOCTYPE html>
+
+<html class="light" lang="en">
+
+<head>
+    <meta charset="utf-8" />
+    <meta content="width=device-width, initial-scale=1.0" name="viewport" />
+    <title>ResumeCrafter - The Ultimate Resume Guide for 2024</title>
+    <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+    <link href="https://fonts.googleapis.com" rel="preconnect" />
+    <link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect" />
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&amp;display=swap"
+        rel="stylesheet" />
+    <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined" rel="stylesheet" />
+    <script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    colors: {
+                        "primary": "#137fec",
+                        "background-light": "#f6f7f8",
+                        "background-dark": "#101922",
+                    },
+                    fontFamily: {
+                        "display": ["Inter", "sans-serif"]
+                    },
+                    borderRadius: {
+                        "DEFAULT": "0.25rem",
+                        "lg": "0.5rem",
+                        "xl": "0.75rem",
+                        "full": "9999px"
+                    },
+                },
+            },
+        }
+    </script>
+    <style>
+        body {
+            scroll-behavior: smooth;
+        }
+    </style>
+</head>
+
+<body class="bg-background-light dark:bg-background-dark font-display text-slate-800 dark:text-slate-200">
+    <div class="relative flex min-h-screen w-full flex-col">
+        <!-- TopNavBar -->
+        <header
+            class="sticky top-0 z-50 flex items-center justify-between whitespace-nowrap border-b border-solid border-slate-200/80 dark:border-slate-800/80 bg-background-light/80 dark:bg-background-dark/80 backdrop-blur-sm px-4 sm:px-6 lg:px-8 h-16">
+            <div class="flex items-center gap-4 text-slate-900 dark:text-slate-50">
+                <span class="material-symbols-outlined text-primary text-3xl">
+                    article
+                </span>
+                <h2 class="text-lg font-bold tracking-[-0.015em]">ResumeCrafter</h2>
+            </div>
+            <div class="hidden md:flex flex-1 justify-center items-center gap-9">
+                <a class="text-sm font-medium hover:text-primary dark:hover:text-primary transition-colors"
+                    href="#">Resume Guide</a>
+                <a class="text-sm font-medium hover:text-primary dark:hover:text-primary transition-colors"
+                    href="#">Cover Letters</a>
+                <a class="text-sm font-medium hover:text-primary dark:hover:text-primary transition-colors"
+                    href="#">Blog</a>
+            </div>
+            <div class="flex items-center gap-2">
+                <button
+                    class="flex min-w-[84px] cursor-pointer items-center justify-center overflow-hidden rounded-lg h-10 px-4 bg-primary text-white text-sm font-bold leading-normal tracking-[0.015em] hover:bg-primary/90 transition-colors">
+                    <span class="truncate">Login</span>
+                </button>
+                <button
+                    class="hidden sm:flex min-w-[84px] cursor-pointer items-center justify-center overflow-hidden rounded-lg h-10 px-4 bg-slate-200 dark:bg-slate-800 text-slate-900 dark:text-slate-50 text-sm font-bold leading-normal tracking-[0.015em] hover:bg-slate-300 dark:hover:bg-slate-700 transition-colors">
+                    <span class="truncate">Sign Up</span>
+                </button>
+            </div>
+        </header>
+        <!-- Main Content Area -->
+        <main class="w-full max-w-7xl mx-auto p-4 sm:p-6 lg:p-8">
+            <div class="flex flex-col lg:flex-row gap-8">
+                <!-- SideNavBar (Sticky) -->
+                <aside class="w-full lg:w-64 lg:sticky lg:top-24 self-start">
+                    <div
+                        class="flex h-full flex-col justify-between bg-white dark:bg-slate-900/50 p-4 rounded-xl border border-slate-200 dark:border-slate-800">
+                        <div class="flex flex-col gap-4">
+                            <div class="flex items-center gap-3">
+                                <div class="bg-primary/10 rounded-full size-10 flex items-center justify-center">
+                                    <span class="material-symbols-outlined text-primary">
+                                        menu_book
+                                    </span>
+                                </div>
+                                <div class="flex flex-col">
+                                    <h1 class="text-base font-medium leading-normal text-slate-900 dark:text-slate-50">
+                                        Resume Sections</h1>
+                                    <p class="text-sm font-normal leading-normal text-slate-500 dark:text-slate-400">
+                                        Jump to a section</p>
+                                </div>
+                            </div>
+                            <nav class="flex flex-col gap-1">
+                                <a class="flex items-center gap-3 px-3 py-2 rounded-lg hover:bg-slate-100 dark:hover:bg-slate-800 group transition-colors"
+                                    href="#contact">
+                                    <span
+                                        class="material-symbols-outlined text-slate-500 dark:text-slate-400 group-hover:text-primary transition-colors">person</span>
+                                    <p
+                                        class="text-sm font-medium text-slate-700 dark:text-slate-300 group-hover:text-slate-900 dark:group-hover:text-slate-100 transition-colors">
+                                        Contact Information</p>
+                                </a>
+                                <a class="flex items-center gap-3 px-3 py-2 rounded-lg hover:bg-slate-100 dark:hover:bg-slate-800 group transition-colors"
+                                    href="#summary">
+                                    <span
+                                        class="material-symbols-outlined text-slate-500 dark:text-slate-400 group-hover:text-primary transition-colors">subject</span>
+                                    <p
+                                        class="text-sm font-medium text-slate-700 dark:text-slate-300 group-hover:text-slate-900 dark:group-hover:text-slate-100 transition-colors">
+                                        Summary/Objective</p>
+                                </a>
+                                <a class="flex items-center gap-3 px-3 py-2 rounded-lg hover:bg-slate-100 dark:hover:bg-slate-800 group transition-colors"
+                                    href="#experience">
+                                    <span
+                                        class="material-symbols-outlined text-slate-500 dark:text-slate-400 group-hover:text-primary transition-colors">work</span>
+                                    <p
+                                        class="text-sm font-medium text-slate-700 dark:text-slate-300 group-hover:text-slate-900 dark:group-hover:text-slate-100 transition-colors">
+                                        Work Experience</p>
+                                </a>
+                                <a class="flex items-center gap-3 px-3 py-2 rounded-lg hover:bg-slate-100 dark:hover:bg-slate-800 group transition-colors"
+                                    href="#education">
+                                    <span
+                                        class="material-symbols-outlined text-slate-500 dark:text-slate-400 group-hover:text-primary transition-colors">school</span>
+                                    <p
+                                        class="text-sm font-medium text-slate-700 dark:text-slate-300 group-hover:text-slate-900 dark:group-hover:text-slate-100 transition-colors">
+                                        Education</p>
+                                </a>
+                                <a class="flex items-center gap-3 px-3 py-2 rounded-lg hover:bg-slate-100 dark:hover:bg-slate-800 group transition-colors"
+                                    href="#skills">
+                                    <span
+                                        class="material-symbols-outlined text-slate-500 dark:text-slate-400 group-hover:text-primary transition-colors">psychology</span>
+                                    <p
+                                        class="text-sm font-medium text-slate-700 dark:text-slate-300 group-hover:text-slate-900 dark:group-hover:text-slate-100 transition-colors">
+                                        Skills</p>
+                                </a>
+                                <a class="flex items-center gap-3 px-3 py-2 rounded-lg hover:bg-slate-100 dark:hover:bg-slate-800 group transition-colors"
+                                    href="#trends">
+                                    <span
+                                        class="material-symbols-outlined text-slate-500 dark:text-slate-400 group-hover:text-primary transition-colors">trending_up</span>
+                                    <p
+                                        class="text-sm font-medium text-slate-700 dark:text-slate-300 group-hover:text-slate-900 dark:group-hover:text-slate-100 transition-colors">
+                                        Modern Trends</p>
+                                </a>
+                            </nav>
+                        </div>
+                    </div>
+                </aside>
+                <!-- Content Column -->
+                <div class="flex-1 flex flex-col gap-8">
+                    <!-- HeroSection -->
+                    <div
+                        class="flex flex-col gap-6 p-6 sm:p-8 md:flex-row bg-white dark:bg-slate-900/50 rounded-xl border border-slate-200 dark:border-slate-800">
+                        <div class="flex flex-col gap-6 md:justify-center flex-1">
+                            <div class="flex flex-col gap-2 text-left">
+                                <h1
+                                    class="text-4xl font-black leading-tight tracking-[-0.033em] text-slate-900 dark:text-slate-50 sm:text-5xl">
+                                    Craft Your 2024 Resume with Confidence</h1>
+                                <h2 class="text-base font-normal leading-normal text-slate-600 dark:text-slate-300">
+                                    Build a professional, modern resume that stands out to recruiters and lands you more
+                                    interviews. Get started with our expert tips and examples.</h2>
+                            </div>
+                            <div class="flex flex-wrap gap-3">
+                                <button
+                                    class="flex min-w-[84px] max-w-[480px] cursor-pointer items-center justify-center overflow-hidden rounded-lg h-12 px-5 bg-primary text-white text-base font-bold leading-normal tracking-[0.015em] hover:bg-primary/90 transition-colors">
+                                    <span class="truncate">Download Template</span>
+                                </button>
+                                <button
+                                    class="flex min-w-[84px] max-w-[480px] cursor-pointer items-center justify-center overflow-hidden rounded-lg h-12 px-5 bg-slate-200 dark:bg-slate-800 text-slate-900 dark:text-slate-50 text-base font-bold leading-normal tracking-[0.015em] hover:bg-slate-300 dark:hover:bg-slate-700 transition-colors">
+                                    <span class="truncate">Get Expert Review</span>
+                                </button>
+                            </div>
+                        </div>
+                        <div class="w-full bg-center bg-no-repeat aspect-video bg-cover rounded-lg md:max-w-xs lg:max-w-sm"
+                            data-alt="Abstract gradient illustration representing resume creation"
+                            style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuDq8FF6LTZCQ9wfkwk8wYRIvFPpxqWPps0vRtE1ojI5du8JYeWRk9aKXPVDfy7Udd8ZfwMaUxJ4Eh7NCxbOTniOJQ46La0Mz-Pkg9zXYg41SIbhoP2SFk4VnqFkC-63sFbCf6-u7SJ8BcAhq9faZZBe7hthPhi4slPUx6afvuIrDmMhI9U7MRcXim12jhd8usSSkqCDHbE3nSYTkeoh6ikFS0GoA-TI-64moauQweNHJ73FgEAQBrvVzzyvrMcIxS6XuwAxDV4WfTs");'>
+                        </div>
+                    </div>
+                    <!-- PageHeading -->
+                    <div class="flex flex-wrap justify-between gap-3 p-4">
+                        <p
+                            class="text-4xl font-black leading-tight tracking-[-0.033em] min-w-72 text-slate-900 dark:text-slate-50">
+                            The Ultimate Resume Guide for 2024</p>
+                    </div>
+                    <!-- Content Cards for each section -->
+                    <div class="flex flex-col gap-8">
+                        <section
+                            class="flex flex-col p-6 sm:p-8 bg-white dark:bg-slate-900/50 rounded-xl border border-slate-200 dark:border-slate-800"
+                            id="contact">
+                            <h2
+                                class="text-[22px] font-bold leading-tight tracking-[-0.015em] text-slate-900 dark:text-slate-50 pb-4">
+                                Contact Information</h2>
+                            <p class="text-slate-600 dark:text-slate-300 mb-4">Make it easy for recruiters to contact
+                                you. Include your name, phone number, professional email, and LinkedIn profile URL. Omit
+                                your full physical address for privacy—city and state are sufficient.</p>
+                            <div class="bg-primary/10 dark:bg-primary/20 p-4 rounded-lg flex items-start gap-4">
+                                <span class="material-symbols-outlined text-primary mt-1">lightbulb</span>
+                                <div>
+                                    <h3 class="font-bold text-slate-800 dark:text-slate-100">Pro Tip</h3>
+                                    <p class="text-slate-700 dark:text-slate-200">Use a clean, professional email
+                                        address (e.g., firstname.lastname@email.com). Consider creating a custom URL for
+                                        your LinkedIn profile.</p>
+                                </div>
+                            </div>
+                        </section>
+                        <section
+                            class="flex flex-col p-6 sm:p-8 bg-white dark:bg-slate-900/50 rounded-xl border border-slate-200 dark:border-slate-800"
+                            id="summary">
+                            <h2
+                                class="text-[22px] font-bold leading-tight tracking-[-0.015em] text-slate-900 dark:text-slate-50 pb-4">
+                                Summary / Objective</h2>
+                            <p class="text-slate-600 dark:text-slate-300 mb-6">A summary is a 2-3 sentence overview of
+                                your career, ideal for experienced professionals. An objective states your career goals
+                                and is better for entry-level candidates or career changers.</p>
+                            <details class="group">
+                                <summary
+                                    class="flex items-center justify-between cursor-pointer p-3 bg-slate-100 dark:bg-slate-800 rounded-lg font-medium text-slate-800 dark:text-slate-100 hover:bg-slate-200 dark:hover:bg-slate-700 transition-colors">
+                                    <span>View Summary Example</span>
+                                    <span
+                                        class="material-symbols-outlined transition-transform duration-300 group-open:rotate-180">expand_more</span>
+                                </summary>
+                                <div class="mt-4 p-4 bg-slate-50 dark:bg-slate-800/50 rounded-lg">
+                                    <p class="font-mono text-sm text-slate-700 dark:text-slate-300 select-all">
+                                        "Results-driven Digital Marketing Manager with 5+ years of experience in
+                                        developing and executing successful SEO and content strategies. Proven ability
+                                        to increase organic traffic by 150% and boost lead generation by 40%
+                                        year-over-year. Seeking to leverage expertise in data analysis and team
+                                        leadership to drive growth at a forward-thinking tech company."</p>
+                                </div>
+                            </details>
+                        </section>
+                        <section
+                            class="flex flex-col p-6 sm:p-8 bg-white dark:bg-slate-900/50 rounded-xl border border-slate-200 dark:border-slate-800"
+                            id="experience">
+                            <h2
+                                class="text-[22px] font-bold leading-tight tracking-[-0.015em] text-slate-900 dark:text-slate-50 pb-4">
+                                Work Experience</h2>
+                            <p class="text-slate-600 dark:text-slate-300 mb-6">This is the core of your resume. Use
+                                action verbs and quantify your achievements whenever possible. The STAR method
+                                (Situation, Task, Action, Result) is a great framework for crafting compelling bullet
+                                points.</p>
+                            <h3 class="font-bold text-slate-800 dark:text-slate-100 mb-2">Bullet Point Examples:</h3>
+                            <div class="flex flex-col gap-4">
+                                <div class="p-4 bg-red-50 dark:bg-red-900/30 border-l-4 border-red-500 rounded-r-lg">
+                                    <p class="font-bold text-red-800 dark:text-red-300">Weak:</p>
+                                    <p class="text-red-700 dark:text-red-300/90 ml-2"> - Responsible for managing social
+                                        media accounts.</p>
+                                </div>
+                                <div
+                                    class="p-4 bg-green-50 dark:bg-green-900/30 border-l-4 border-green-500 rounded-r-lg">
+                                    <p class="font-bold text-green-800 dark:text-green-300">Strong:</p>
+                                    <p class="text-green-700 dark:text-green-300/90 ml-2 select-all"> - Grew social
+                                        media engagement by 35% across four platforms (Facebook, Twitter, Instagram,
+                                        LinkedIn) by implementing a data-driven content calendar and A/B testing post
+                                        formats.</p>
+                                </div>
+                            </div>
+                        </section>
+                        <section
+                            class="flex flex-col p-6 sm:p-8 bg-white dark:bg-slate-900/50 rounded-xl border border-slate-200 dark:border-slate-800"
+                            id="education">
+                            <h2
+                                class="text-[22px] font-bold leading-tight tracking-[-0.015em] text-slate-900 dark:text-slate-50 pb-4">
+                                Education</h2>
+                            <p class="text-slate-600 dark:text-slate-300">List your highest degree first. Include the
+                                name of the institution, degree obtained, and graduation date. You can omit the
+                                graduation date if it was more than 10 years ago. Only include GPA if it's 3.5 or
+                                higher.</p>
+                        </section>
+                        <section
+                            class="flex flex-col p-6 sm:p-8 bg-white dark:bg-slate-900/50 rounded-xl border border-slate-200 dark:border-slate-800"
+                            id="skills">
+                            <h2
+                                class="text-[22px] font-bold leading-tight tracking-[-0.015em] text-slate-900 dark:text-slate-50 pb-4">
+                                Skills</h2>
+                            <p class="text-slate-600 dark:text-slate-300 mb-4">Create separate subsections for
+                                "Technical Skills" (e.g., Python, SQL, Adobe Creative Suite) and "Soft Skills" (e.g.,
+                                Leadership, Communication, Problem-Solving). Tailor this section to match the keywords
+                                in the job description.</p>
+                        </section>
+                        <section
+                            class="flex flex-col p-6 sm:p-8 bg-white dark:bg-slate-900/50 rounded-xl border border-slate-200 dark:border-slate-800"
+                            id="trends">
+                            <h2
+                                class="text-[22px] font-bold leading-tight tracking-[-0.015em] text-slate-900 dark:text-slate-50 pb-4">
+                                Modern Trends for 2024</h2>
+                            <ul class="list-disc list-inside space-y-2 text-slate-600 dark:text-slate-300">
+                                <li><strong>ATS Optimization:</strong> Use standard section headings and keywords from
+                                    the job description to ensure your resume passes through Applicant Tracking Systems.
+                                </li>
+                                <li><strong>AI-Powered Tools:</strong> Leverage AI tools for grammar checks and to help
+                                    craft initial drafts, but always personalize and verify the content.</li>
+                                <li><strong>Clean Formatting:</strong> Recruiters spend seconds scanning resumes. Use a
+                                    clean, single-column format with ample white space and a readable sans-serif font.
+                                </li>
+                                <li><strong>Impact-Oriented Language:</strong> Focus on results and impact, not just
+                                    duties. Show what you accomplished, not just what you did.</li>
+                            </ul>
+                        </section>
+                        <section
+                            class="flex flex-col items-center text-center p-6 sm:p-8 bg-primary/10 dark:bg-primary/20 rounded-xl border border-primary/20 dark:border-primary/30">
+                            <h2 class="text-2xl font-bold text-slate-900 dark:text-slate-50 mb-2">Ready to Build Your
+                                Resume?</h2>
+                            <p class="max-w-xl text-slate-600 dark:text-slate-300 mb-6">Use our proven templates and
+                                AI-powered builder to create a job-winning resume in minutes.</p>
+                            <button
+                                class="flex min-w-[84px] cursor-pointer items-center justify-center overflow-hidden rounded-lg h-12 px-6 bg-primary text-white text-base font-bold leading-normal tracking-[0.015em] hover:bg-primary/90 transition-colors">
+                                <span class="truncate">Create My Resume Now</span>
+                            </button>
+                        </section>
+                    </div>
+                </div>
+            </div>
+        </main>
+        <!-- Footer -->
+        <footer class="w-full bg-white dark:bg-slate-900/50 border-t border-slate-200 dark:border-slate-800 mt-12">
+            <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-8">
+                <div class="flex flex-col md:flex-row justify-between items-center gap-6">
+                    <div class="flex items-center gap-3 text-slate-900 dark:text-slate-50">
+                        <span class="material-symbols-outlined text-primary text-2xl">
+                            article
+                        </span>
+                        <h2 class="text-base font-bold">ResumeCrafter</h2>
+                    </div>
+                    <div class="flex gap-6 text-sm font-medium text-slate-600 dark:text-slate-400">
+                        <a class="hover:text-primary transition-colors" href="#">About</a>
+                        <a class="hover:text-primary transition-colors" href="#">Contact</a>
+                        <a class="hover:text-primary transition-colors" href="#">Privacy Policy</a>
+                    </div>
+                    <p class="text-sm text-slate-500 dark:text-slate-500">© 2024 ResumeCrafter. All Rights Reserved.</p>
+                </div>
+            </div>
+        </footer>
+    </div>
+</body>
+
+</html>

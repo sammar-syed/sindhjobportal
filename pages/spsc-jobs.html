@@ -1,0 +1,353 @@
+<!DOCTYPE html>
+
+<html class="light" lang="en">
+
+<head>
+    <meta charset="utf-8" />
+    <meta content="width=device-width, initial-scale=1.0" name="viewport" />
+    <title>SPSC Jobs 2025 - Sindh Job Portal</title>
+    <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+    <link href="https://fonts.googleapis.com" rel="preconnect" />
+    <link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect" />
+    <link rel="stylesheet" href="../css/style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Public+Sans:wght@400;500;700;900&amp;display=swap"
+        rel="stylesheet" />
+    <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined" rel="stylesheet" />
+    <script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    colors: {
+                        "primary": "#13eca4",
+                        "background-light": "#f6f8f7",
+                        "background-dark": "#10221c",
+                        "text-light": "#111816",
+                        "text-dark": "#e8e8e8",
+                        "subtle-light": "#61897c",
+                        "subtle-dark": "#a0b3ac",
+                        "card-light": "#ffffff",
+                        "card-dark": "#1a2c26",
+                        "border-light": "#f0f4f3",
+                        "border-dark": "#2a3c36",
+                    },
+                    fontFamily: {
+                        "display": ["Public Sans", "sans-serif"]
+                    },
+                    borderRadius: {
+                        "DEFAULT": "0.25rem",
+                        "lg": "0.5rem",
+                        "xl": "0.75rem",
+                        "full": "9999px"
+                    },
+                },
+            },
+        }
+    </script>
+</head>
+
+<body class="bg-background-light dark:bg-background-dark font-display text-text-light dark:text-text-dark">
+    <div class="relative flex min-h-screen w-full flex-col">
+
+        <!-- TOP NAV WRAPPER (sticky) -->
+        <div id="topNav"
+            class="bg-white sticky top-0 left-0 w-full z-50 border-b border-border-light dark:border-border-dark">
+            <div class="flex items-center justify-between px-4 sm:px-10 py-3 lg:py-4 lg:px-16">
+
+                <!-- Logo -->
+                <div class="flex items-center gap-4">
+                    <img src="../images/logo.png" alt="Logo" class="h-10 lg:h-12">
+                </div>
+
+                <!-- Desktop Navigation -->
+                <nav class="hidden lg:flex flex-1 justify-center gap-8">
+                    <a href="index.html"
+                        class="text-text-light dark:text-text-dark text-sm font-medium hover:text-primary transition-colors">Home</a>
+                    <a href="./pages/blog.html"
+                        class="text-text-light dark:text-text-dark text-sm font-medium hover:text-primary transition-colors">Sindh
+                        Job Portal Jobs 2025</a>
+                    <a href="#"
+                        class="text-text-light dark:text-text-dark text-sm font-medium hover:text-primary transition-colors">Spsc
+                        Jobs 2025</a>
+                    <a href="#"
+                        class="text-text-light dark:text-text-dark text-sm font-medium hover:text-primary transition-colors">Fpsc
+                        Jobs 2025</a>
+                    <a href="#"
+                        class="text-text-light dark:text-text-dark text-sm font-medium hover:text-primary transition-colors">STS
+                        Jobs 2025</a>
+                    <a href="./pages/all-jobs.html"
+                        class="text-text-light dark:text-text-dark text-sm font-medium hover:text-primary transition-colors">All
+                        Latest Jobs</a>
+                    <a href="./pages/about.html"
+                        class="text-text-light dark:text-text-dark text-sm font-medium hover:text-primary transition-colors">About</a>
+                    <a href="./pages/contact.html"
+                        class="text-text-light dark:text-text-dark text-sm font-medium hover:text-primary transition-colors">Contact</a>
+                </nav>
+
+                <!-- Desktop Login Button -->
+                <div class="hidden lg:flex">
+                    <button
+                        class="flex items-center justify-center rounded-lg h-10 px-4 bg-primary text-white text-sm font-bold hover:bg-opacity-90 transition-colors">
+                        Login
+                    </button>
+                </div>
+
+                <!-- Mobile Hamburger Button -->
+                <button id="mobileMenuBtn" aria-expanded="false" aria-controls="mobileMenu"
+                    class="lg:hidden p-2 rounded-md hover:bg-gray-200 dark:hover:bg-gray-700">
+                    <span class="material-symbols-outlined">menu</span>
+                </button>
+
+            </div>
+        </div>
+
+        <!-- ===== Place this MOBILE MENU OUTSIDE the sticky wrapper (put it near end of body) ===== -->
+        <div id="mobileMenu"
+            class="fixed inset-0 z-[2147483647] hidden bg-background-light dark:bg-background-dark transform -translate-y-full opacity-0 transition-transform duration-300 ease-in-out overflow-auto"
+            aria-hidden="true" role="dialog" aria-modal="true">
+
+            <!-- Top Row: Logo + Close Button -->
+            <div
+                class="flex items-center justify-between px-4 py-3 border-b border-border-light dark:border-border-dark">
+                <img src="./images/logo.png" alt="Logo" class="h-10">
+                <button id="mobileMenuCloseBtn" class="p-2 rounded-md hover:bg-gray-200 dark:hover:bg-gray-700"
+                    aria-label="Close menu">
+                    <span class="material-symbols-outlined">close</span>
+                </button>
+            </div>
+
+            <!-- Menu Items -->
+            <nav class="flex flex-col px-4 py-4 gap-4">
+                <a href="index.html"
+                    class="text-text-light dark:text-text-dark text-sm font-medium hover:text-primary transition-colors">Home</a>
+                <a href="./pages/blog.html"
+                    class="text-text-light dark:text-text-dark text-sm font-medium hover:text-primary transition-colors">Sindh
+                    Job Portal Jobs 2025</a>
+                <a href="./pages/blog.html"
+                    class="text-text-light dark:text-text-dark text-sm font-medium hover:text-primary transition-colors">Spsc
+                    Jobs 2025</a>
+                <a href="./pages/blog.html"
+                    class="text-text-light dark:text-text-dark text-sm font-medium hover:text-primary transition-colors">Fpsc
+                    Jobs 2025</a>
+                <a href="./pages/blog.html"
+                    class="text-text-light dark:text-text-dark text-sm font-medium hover:text-primary transition-colors">STS
+                    Jobs 2025</a>
+                <a href="./pages/all-jobs.html"
+                    class="text-text-light dark:text-text-dark text-sm font-medium hover:text-primary transition-colors">All
+                    Latest Jobs</a>
+                <a href="./pages/about.html"
+                    class="text-text-light dark:text-text-dark text-sm font-medium hover:text-primary transition-colors">About</a>
+                <a href="./pages/contact.html"
+                    class="text-text-light dark:text-text-dark text-sm font-medium hover:text-primary transition-colors">Contact</a>
+
+                <button
+                    class="flex items-center justify-center rounded-lg h-10 px-4 bg-primary text-white text-sm font-bold hover:bg-opacity-90 transition-colors mt-2">
+                    Login
+                </button>
+            </nav>
+        </div>
+
+        <!-- Social -->
+
+        <div class="relative z-0 flex items-center gap-6 bg-green-700 text-white px-6 py-2 text-sm hidden md:flex">
+            <div class="flex items-center gap-4 socia">
+                <a href="https://www.facebook.com/profile.php?id=61583885787448" class="hover:text-gray-200 transition"
+                    style="margin-left: 120px;">Facebook</a>
+                <a href="#" class="hover:text-gray-200 transition">YouTube</a>
+            </div>
+
+            <div class="flex items-center gap-4 ml-auto">
+                <a href="tel:0715644214" class="hover:text-gray-200 transition">071-5644214</a>
+                <a href="mailto:support@sindhjobportal.org" class="hover:text-gray-200 transition"
+                    style="margin-right: 120px;">support@sindhjobportal.org</a>
+            </div>
+        </div>
+
+        <main class="flex w-full flex-1 flex-col items-center">
+            <div class="w-full max-w-7xl px-4 py-8">
+                <!-- HeroSection -->
+                <div class="@container">
+                    <div class="@[480px]:p-0">
+                        <div class="relative flex min-h-[400px] flex-col items-center justify-center gap-6 overflow-hidden bg-cover bg-center bg-no-repeat p-4 text-center @[480px]:gap-8 @[480px]:rounded-xl"
+                            data-alt="Abstract green and dark teal gradient background"
+                            style='background-image: linear-gradient(rgba(16, 34, 28, 0.6) 0%, rgba(16, 34, 28, 0.9) 100%), url("https://lh3.googleusercontent.com/aida-public/AB6AXuCk9I9fcPoqEQBhd9NQjYkbY8U1UCoxkM_usrB5zX2fRRPmv_EBj-ceVh5y1_EgBSpB054bP2Aveat59iTt2U6tq2DCBj6ChgT7qM1bVxZu012XfCh8PsHMplmc16O9_e_9LvWkb0yL5S67-DFSitiIx9vsHc6YbQQ-_-UDHQfxsUl6hdltdFpMmhJhNe8typ0wA-kkWrqI_w7rvr9Vx8esM7oTVoz7qN4s21JDLY4cZestzIorF7KmrrajPyhZU6dbCA2spd3LDLo");'>
+                            <div class="flex flex-col gap-2">
+                                <h1
+                                    class="text-4xl font-black leading-tight tracking-tighter text-white @[480px]:text-5xl">
+                                    SPSC Jobs 2025</h1>
+                                <h2 class="max-w-2xl text-base font-normal leading-normal text-slate-200">Official Sindh
+                                    Public Service Commission Advertisements. Find and apply for the latest government
+                                    career opportunities in Sindh.</h2>
+                            </div>
+                            <button
+                                class="flex h-12 min-w-[84px] max-w-[480px] cursor-pointer items-center justify-center overflow-hidden rounded-lg bg-primary px-5 text-base font-bold text-background-dark transition-opacity hover:opacity-80">
+                                <span class="truncate">View All Jobs</span>
+                            </button>
+                        </div>
+                    </div>
+                </div>
+                <!-- Main Content Area -->
+                <div class="mt-8">
+                    <!-- Breadcrumbs -->
+                    <div class="flex flex-wrap gap-2 px-2 py-4">
+                        <a class="text-sm font-medium text-subtle-light hover:text-primary dark:text-subtle-dark dark:hover:text-primary"
+                            href="#">Home</a>
+                        <span class="text-sm font-medium text-subtle-light dark:text-subtle-dark">/</span>
+                        <a class="text-sm font-medium text-subtle-light hover:text-primary dark:text-subtle-dark dark:hover:text-primary"
+                            href="#">Jobs</a>
+                        <span class="text-sm font-medium text-subtle-light dark:text-subtle-dark">/</span>
+                        <span class="text-sm font-medium text-text-light dark:text-text-dark">SPSC Jobs 2025</span>
+                    </div>
+                    <!-- Chips -->
+                    <div class="flex flex-wrap gap-3 p-2">
+                        <button
+                            class="flex h-8 shrink-0 items-center justify-center gap-x-2 rounded-full bg-border-light px-3 text-sm font-medium text-text-light transition-colors hover:bg-primary/20 dark:bg-border-dark dark:text-text-dark dark:hover:bg-primary/30">
+                            Sort by: Latest
+                            <span class="material-symbols-outlined text-base">expand_more</span>
+                        </button>
+                        <button
+                            class="flex h-8 shrink-0 items-center justify-center gap-x-2 rounded-full bg-border-light px-3 text-sm font-medium text-text-light transition-colors hover:bg-primary/20 dark:bg-border-dark dark:text-text-dark dark:hover:bg-primary/30">
+                            Filter by Department
+                            <span class="material-symbols-outlined text-base">expand_more</span>
+                        </button>
+                    </div>
+                    <!-- Job Listings Grid -->
+                    <div class="mt-6 grid grid-cols-1 gap-6 md:grid-cols-2 lg:grid-cols-3">
+                        <!-- Card 1 -->
+                        <div class="@container">
+                            <div
+                                class="flex flex-col items-stretch justify-start rounded-xl border border-border-light bg-card-light shadow-sm transition-shadow hover:shadow-md dark:border-border-dark dark:bg-card-dark">
+                                <div class="w-full cursor-pointer bg-center bg-no-repeat aspect-video bg-cover rounded-t-xl"
+                                    data-alt="Official job advertisement for a Lecturer position"
+                                    style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuCtdpTQ0FzZJQH5paGaGDkXbZPFVto0L0KnMvYvv3RcZbmWYPGgpuMdirsPe8neJCCrMSOkr90H9vPpz2X5UhrsNTcFkxoJP5mBUViu8LjUlAnUvrjrAamLCluudDQka6Qqm6g-D8XMzXOmW-fEMg3I8Ue3Kshp4RE08jtWB_8uDPXbtAaIJA3zDU73JSXtTvu5ffOD28pA5CC3Iw7p0igvMT6a8uLNzOUtH67WLVwAwlh8K7HMBwC8-R0oVEAclNNYZwMy25tlZ-s");'>
+                                </div>
+                                <div class="flex w-full min-w-72 grow flex-col items-stretch justify-center gap-2 p-4">
+                                    <p class="text-xs font-medium text-subtle-light dark:text-subtle-dark">Advertisement
+                                        No. 01/2025</p>
+                                    <p class="text-lg font-bold leading-tight tracking-tight">Lecturer in Computer
+                                        Science (BPS-17)</p>
+                                    <div class="flex flex-col gap-3 pt-1">
+                                        <p
+                                            class="text-sm font-normal leading-normal text-subtle-light dark:text-subtle-dark">
+                                            Education &amp; Literacy Department. Qualifications: Master's Degree. Age
+                                            Limit: 21-35 Years.</p>
+                                        <div class="flex items-center justify-between gap-3">
+                                            <p class="text-xs font-semibold text-subtle-light dark:text-subtle-dark">
+                                                Last Date: 30th Mar 2025</p>
+                                            <button
+                                                class="flex h-9 min-w-[84px] cursor-pointer items-center justify-center overflow-hidden rounded-lg bg-primary px-4 text-sm font-bold text-background-dark transition-opacity hover:opacity-80">
+                                                <span class="truncate">Apply Now</span>
+                                            </button>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                        <!-- Card 2 -->
+                        <div class="@container">
+                            <div
+                                class="flex flex-col items-stretch justify-start rounded-xl border border-border-light bg-card-light shadow-sm transition-shadow hover:shadow-md dark:border-border-dark dark:bg-card-dark">
+                                <div class="w-full cursor-pointer bg-center bg-no-repeat aspect-video bg-cover rounded-t-xl"
+                                    data-alt="Official job advertisement for a Medical Officer position"
+                                    style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuByTsSt2evWIFmn68a383fPF-5WIgmcmFlwqhcgcGRjI88rlz-bR_H3kRketA4cubJO6xge40kM7U0bNGW2O_mkBaURnOmj23sG0YIB91USrRJQrSxz8G6k9p0n5sevY3ZKt6RC6AXz5dtbkv8Eg-tcL3qG-SKWcx2R8TpKO8gw2u7gTnnuLYIl8pLbkhyDbtNMPBLPXVmiNVZJSnHNvfNJZdUzP5UsnsfrVSegCYD2eNoeNAs8kw8tWojj41DOtY7gI-YG2_MVsTA");'>
+                                </div>
+                                <div class="flex w-full min-w-72 grow flex-col items-stretch justify-center gap-2 p-4">
+                                    <p class="text-xs font-medium text-subtle-light dark:text-subtle-dark">Advertisement
+                                        No. 02/2025</p>
+                                    <p class="text-lg font-bold leading-tight tracking-tight">Medical Officer (BPS-17)
+                                    </p>
+                                    <div class="flex flex-col gap-3 pt-1">
+                                        <p
+                                            class="text-sm font-normal leading-normal text-subtle-light dark:text-subtle-dark">
+                                            Health Department. Qualifications: MBBS. Age Limit: 22-35 Years.</p>
+                                        <div class="flex items-center justify-between gap-3">
+                                            <p class="text-xs font-semibold text-subtle-light dark:text-subtle-dark">
+                                                Last Date: 15th Apr 2025</p>
+                                            <button
+                                                class="flex h-9 min-w-[84px] cursor-pointer items-center justify-center overflow-hidden rounded-lg bg-primary px-4 text-sm font-bold text-background-dark transition-opacity hover:opacity-80">
+                                                <span class="truncate">Apply Now</span>
+                                            </button>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                        <!-- Card 3 -->
+                        <div class="@container">
+                            <div
+                                class="flex flex-col items-stretch justify-start rounded-xl border border-border-light bg-card-light shadow-sm transition-shadow hover:shadow-md dark:border-border-dark dark:bg-card-dark">
+                                <div class="w-full cursor-pointer bg-center bg-no-repeat aspect-video bg-cover rounded-t-xl"
+                                    data-alt="Official job advertisement for an Assistant Engineer position"
+                                    style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuB2bEj1loxcGtUUvynrb1AlNqSaKli2-fGbmZLASkQ6jeAEwHCiLmRayL38yPHAgKSapZLO0TL0NbnykgQTdU-546iDlntPhAnsIGkCj2Q0kZtz_mGaQWsJLvjU-FGyAOkR9fMv5rxp0y0mB2IeZpsI1bj3uMCb7tDHESK2tKazn76h_DT1w3IT9-UUdOT7NI69pj1lH4VlSgRPxKHAMZSz9Mpwf9reGDbNWuQRPn5iEr4PqzlkgmOiWauUzsOSM24j09oscLHs01s");'>
+                                </div>
+                                <div class="flex w-full min-w-72 grow flex-col items-stretch justify-center gap-2 p-4">
+                                    <p class="text-xs font-medium text-subtle-light dark:text-subtle-dark">Advertisement
+                                        No. 03/2025</p>
+                                    <p class="text-lg font-bold leading-tight tracking-tight">Assistant Engineer
+                                        (BPS-17)</p>
+                                    <div class="flex flex-col gap-3 pt-1">
+                                        <p
+                                            class="text-sm font-normal leading-normal text-subtle-light dark:text-subtle-dark">
+                                            Works &amp; Services Department. Qualifications: B.E Civil. Age Limit: 21-30
+                                            Years.</p>
+                                        <div class="flex items-center justify-between gap-3">
+                                            <p class="text-xs font-semibold text-subtle-light dark:text-subtle-dark">
+                                                Last Date: 25th Apr 2025</p>
+                                            <button
+                                                class="flex h-9 min-w-[84px] cursor-pointer items-center justify-center overflow-hidden rounded-lg bg-primary px-4 text-sm font-bold text-background-dark transition-opacity hover:opacity-80">
+                                                <span class="truncate">Apply Now</span>
+                                            </button>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                        <!-- Add more cards as needed -->
+                    </div>
+                    <!-- Pagination -->
+                    <div class="mt-10 flex items-center justify-center gap-2">
+                        <button
+                            class="flex h-9 w-9 cursor-pointer items-center justify-center overflow-hidden rounded-lg border border-border-light bg-card-light text-sm font-medium text-subtle-light transition-colors hover:bg-border-light dark:border-border-dark dark:bg-card-dark dark:text-subtle-dark dark:hover:bg-border-dark">
+                            <span class="material-symbols-outlined text-xl">chevron_left</span>
+                        </button>
+                        <button
+                            class="flex h-9 w-9 cursor-pointer items-center justify-center overflow-hidden rounded-lg bg-primary text-sm font-bold text-background-dark">1</button>
+                        <button
+                            class="flex h-9 w-9 cursor-pointer items-center justify-center overflow-hidden rounded-lg border border-border-light bg-card-light text-sm font-medium text-text-light transition-colors hover:bg-border-light dark:border-border-dark dark:bg-card-dark dark:text-text-dark dark:hover:bg-border-dark">2</button>
+                        <button
+                            class="flex h-9 w-9 cursor-pointer items-center justify-center overflow-hidden rounded-lg border border-border-light bg-card-light text-sm font-medium text-text-light transition-colors hover:bg-border-light dark:border-border-dark dark:bg-card-dark dark:text-text-dark dark:hover:bg-border-dark">3</button>
+                        <span class="text-subtle-light dark:text-subtle-dark">...</span>
+                        <button
+                            class="flex h-9 w-9 cursor-pointer items-center justify-center overflow-hidden rounded-lg border border-border-light bg-card-light text-sm font-medium text-text-light transition-colors hover:bg-border-light dark:border-border-dark dark:bg-card-dark dark:text-text-dark dark:hover:bg-border-dark">8</button>
+                        <button
+                            class="flex h-9 w-9 cursor-pointer items-center justify-center overflow-hidden rounded-lg border border-border-light bg-card-light text-sm font-medium text-subtle-light transition-colors hover:bg-border-light dark:border-border-dark dark:bg-card-dark dark:text-subtle-dark dark:hover:bg-border-dark">
+                            <span class="material-symbols-outlined text-xl">chevron_right</span>
+                        </button>
+                    </div>
+                </div>
+            </div>
+        </main>
+        <!-- Footer Component -->
+        <footer class="footer-style">
+            <div class="container mx-auto max-w-6xl py-3">
+                <div class="flex flex-col md:flex-row justify-between items-center gap-6">
+                    <div class="flex items-center gap-4">
+                        <div class="">
+                            <img src="../images/colored-logo.png" alt="" width="120px">
+
+                        </div>
+                    </div>
+                    <p class="text-sm text-white dark:text-text-dark-secondary">
+                        © 2024 Government of Sindh. All rights reserved.
+                    </p>
+                    <div class="flex items-center gap-4 text-white dark:text-white">
+                        <a class="hover:text-primary-dark dark:hover:text-primary" href="#">Privacy Policy</a>
+                        <a class="hover:text-primary-dark dark:hover:text-primary" href="#">Terms of Service</a>
+                    </div>
+                </div>
+            </div>
+        </footer>
+    </div>
+</body>
+
+</html>

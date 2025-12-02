@@ -1,0 +1,978 @@
+<html lang="en">
+
+<head>
+    <meta charset="utf-8" />
+    <meta content="width=device-width, initial-scale=1.0" name="viewport" />
+    <title>Sindh Job Portal - Official Job Portal for Jobs in Sindh</title>
+    <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+    <link href="https://fonts.googleapis.com" rel="preconnect" />
+    <link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect" />
+    <link rel="icon" type="image/png" href="/images/sjp-icon.png">
+    <link rel="stylesheet" href="./css/style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Public+Sans:wght@400;500;700;900&amp;display=swap"
+        rel="stylesheet" />
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css"
+        integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw=="
+        crossorigin="anonymous" referrerpolicy="no-referrer" />
+    <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined" rel="stylesheet" />
+    <script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    colors: {
+                        "primary": {
+                            DEFAULT: "#006A4E",
+                            light: "#20C997"
+                        },
+                        "background": {
+                            "light": "#F8F9FA",
+                            "dark": "#11211c"
+                        },
+                        "text-light": "#343A40",
+                        "text-dark": "#DEE2E6",
+                        "border-light": "#DEE2E6",
+                        "border-dark": "#343A40",
+                    },
+                    fontFamily: {
+                        "display": ["Public Sans", "sans-serif"]
+                    },
+                    borderRadius: { "DEFAULT": "0.25rem", "lg": "0.5rem", "xl": "0.75rem", "full": "9999px" },
+                },
+            },
+        }
+    </script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css"
+        integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw=="
+        crossorigin="anonymous" referrerpolicy="no-referrer" />
+</head>
+
+<body class="font-display bg-background-light dark:bg-background-dark text-text-light dark:text-text-dark">
+    <div class="relative flex min-h-screen w-full flex-col group/design-root overflow-hidden">
+        <div class="layout-container flex h-full grow flex-col">
+            <!-- TOP NAV WRAPPER (sticky) -->
+            <div id="topNav"
+                class="bg-white sticky top-0 left-0 w-full z-50 border-b border-border-light dark:border-border-dark">
+                <div class="flex items-center justify-between px-4 sm:px-10 py-3 lg:py-4 lg:px-16">
+
+                    <!-- Logo -->
+                    <div class="flex items-center gap-4">
+                        <img src="./images/logo.png" alt="Logo" class="h-10 lg:h-12">
+                    </div>
+
+                    <!-- Desktop Navigation -->
+                    <nav class="hidden lg:flex flex-1 justify-center gap-8">
+                        <a href="index.html"
+                            class="text-text-light dark:text-text-dark text-sm font-medium hover:text-primary transition-colors">Home</a>
+                        <a href="./pages/blog.html"
+                            class="text-text-light dark:text-text-dark text-sm font-medium hover:text-primary transition-colors">Sindh
+                            Job Portal Jobs 2025</a>
+                        <a href="#"
+                            class="text-text-light dark:text-text-dark text-sm font-medium hover:text-primary transition-colors">Spsc
+                            Jobs 2025</a>
+                        <a href="#"
+                            class="text-text-light dark:text-text-dark text-sm font-medium hover:text-primary transition-colors">Fpsc
+                            Jobs 2025</a>
+                        <a href="#"
+                            class="text-text-light dark:text-text-dark text-sm font-medium hover:text-primary transition-colors">STS
+                            Jobs 2025</a>
+                        <a href="./pages/all-jobs.html"
+                            class="text-text-light dark:text-text-dark text-sm font-medium hover:text-primary transition-colors">All
+                            Latest Jobs</a>
+                        <a href="./pages/about.html"
+                            class="text-text-light dark:text-text-dark text-sm font-medium hover:text-primary transition-colors">About</a>
+                        <a href="./pages/contact.html"
+                            class="text-text-light dark:text-text-dark text-sm font-medium hover:text-primary transition-colors">Contact</a>
+                    </nav>
+
+                    <!-- Desktop Login Button -->
+                    <div class="hidden lg:flex">
+                        <button
+                            class="flex items-center justify-center rounded-lg h-10 px-4 bg-primary text-white text-sm font-bold hover:bg-opacity-90 transition-colors">
+                            Login
+                        </button>
+                    </div>
+
+                    <!-- Mobile Hamburger Button -->
+                    <button id="mobileMenuBtn" aria-expanded="false" aria-controls="mobileMenu"
+                        class="lg:hidden p-2 rounded-md hover:bg-gray-200 dark:hover:bg-gray-700">
+                        <span class="material-symbols-outlined">menu</span>
+                    </button>
+
+                </div>
+            </div>
+
+            <!-- ===== Place this MOBILE MENU OUTSIDE the sticky wrapper (put it near end of body) ===== -->
+            <div id="mobileMenu"
+                class="fixed inset-0 z-[2147483647] hidden bg-background-light dark:bg-background-dark transform -translate-y-full opacity-0 transition-transform duration-300 ease-in-out overflow-auto"
+                aria-hidden="true" role="dialog" aria-modal="true">
+
+                <!-- Top Row: Logo + Close Button -->
+                <div
+                    class="flex items-center justify-between px-4 py-3 border-b border-border-light dark:border-border-dark">
+                    <img src="./images/logo.png" alt="Logo" class="h-10">
+                    <button id="mobileMenuCloseBtn" class="p-2 rounded-md hover:bg-gray-200 dark:hover:bg-gray-700"
+                        aria-label="Close menu">
+                        <span class="material-symbols-outlined">close</span>
+                    </button>
+                </div>
+
+                <!-- Menu Items -->
+                <nav class="flex flex-col px-4 py-4 gap-4">
+                    <a href="index.html"
+                        class="text-text-light dark:text-text-dark text-sm font-medium hover:text-primary transition-colors">Home</a>
+                    <a href="./pages/blog.html"
+                        class="text-text-light dark:text-text-dark text-sm font-medium hover:text-primary transition-colors">Sindh
+                        Job Portal Jobs 2025</a>
+                    <a href="./pages/blog.html"
+                        class="text-text-light dark:text-text-dark text-sm font-medium hover:text-primary transition-colors">Spsc
+                        Jobs 2025</a>
+                    <a href="./pages/blog.html"
+                        class="text-text-light dark:text-text-dark text-sm font-medium hover:text-primary transition-colors">Fpsc
+                        Jobs 2025</a>
+                    <a href="./pages/blog.html"
+                        class="text-text-light dark:text-text-dark text-sm font-medium hover:text-primary transition-colors">STS
+                        Jobs 2025</a>
+                    <a href="./pages/all-jobs.html"
+                        class="text-text-light dark:text-text-dark text-sm font-medium hover:text-primary transition-colors">All
+                        Latest Jobs</a>
+                    <a href="./pages/about.html"
+                        class="text-text-light dark:text-text-dark text-sm font-medium hover:text-primary transition-colors">About</a>
+                    <a href="./pages/contact.html"
+                        class="text-text-light dark:text-text-dark text-sm font-medium hover:text-primary transition-colors">Contact</a>
+
+                    <button
+                        class="flex items-center justify-center rounded-lg h-10 px-4 bg-primary text-white text-sm font-bold hover:bg-opacity-90 transition-colors mt-2">
+                        Login
+                    </button>
+                </nav>
+            </div>
+
+            <!-- Social -->
+
+            <div class="relative z-0 flex items-center gap-6 bg-green-700 text-white px-6 py-2 text-sm hidden md:flex">
+                <div class="flex items-center gap-4 socia">
+                    <a href="https://www.facebook.com/profile.php?id=61583885787448"
+                        class="hover:text-gray-200 transition" style="margin-left: 120px;">Facebook</a>
+                    <a href="#" class="hover:text-gray-200 transition">YouTube</a>
+                </div>
+
+                <div class="flex items-center gap-4 ml-auto">
+                    <a href="tel:0715644214" class="hover:text-gray-200 transition">071-5644214</a>
+                    <a href="mailto:support@sindhjobportal.org" class="hover:text-gray-200 transition"
+                        style="margin-right: 120px;">support@sindhjobportal.org</a>
+                </div>
+            </div>
+
+            <main class=" bg-white flex-1">
+                <!-- HeroSection -->
+                <section class="w-full py-16 md:py-24 lg:py-32 bg-white dark:bg-gray-900 bg-banner">
+                    <div class="container mx-auto px-4 md:px-6">
+                        <div class="grid gap-8 lg:grid-cols-2 lg:gap-12">
+                            <div class="flex flex-col justify-center space-y-6">
+                                <div class="space-y-4 slideDown">
+                                    <h1
+                                        class="text-text-light dark:text-text-dark text-4xl font-black leading-tight tracking-tighter sm:text-5xl xl:text-6xl">
+                                        <span style="color:darkgreen">Sindh</span> Job <span
+                                            style="color:darkgreen">Portal</span><br>
+                                        Find Your Career <span style="color:darkcyan">Opportunity</span> in <span
+                                            style="color:darkgreen">Sindh</span>
+                                    </h1>
+                                    <h3 style="color: darkcyan; font-weight: bolder;">Jobs Announced STS BPS 05 to BPS
+                                        15 - SJP Jobs 2025</h3>
+                                    <p class="max-w-[600px] text-text-light/80 dark:text-text-dark/80 md:text-xl">
+                                        The official portal for public sector jobs across the Sindh province. Your
+                                        future
+                                        starts here.
+                                    </p>
+                                </div>
+                                <div class="flex flex-col gap-2 min-[400px]:flex-row">
+                                    <a class="inline-flex h-12 items-center justify-center rounded-lg bg-primary px-8 text-base font-bold text-white shadow transition-colors hover:bg-opacity-90 focus-visible:outline-none focus-visible:ring-1 focus-visible:ring-ring disabled:pointer-events-none disabled:opacity-50"
+                                        href="../pages/all-jobs.html">
+                                        Explore Jobs Now
+                                    </a>
+                                </div>
+                            </div>
+                            <div class="w-full aspect-video overflow-hidden slideDown">
+                                <video class="w-full h-full object-cover" autoplay loop muted playsinline
+                                    aria-label="An abstract representation of professional growth and opportunity in Sindh">
+                                    <source src="./videos/bg-video.mp4" type="video/mp4">
+                                    Your browser does not support the video tag.
+                                </video>
+                            </div>
+                        </div>
+                    </div>
+                </section>
+                <!-- Search and Filter Bar -->
+                <!-- <section
+                    class="w-full py-12 md:py-16 bg-background-light dark:bg-background-dark border-y border-border-light dark:border-border-dark">
+                    <div class="container mx-auto px-4 md:px-6">
+                        <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 items-end gap-4">
+
+                            <label class="flex flex-col flex-1">
+                                <p class="text-base font-medium leading-normal pb-2">Job Title or Keyword</p>
+                                <div class="relative">
+                                    <span
+                                        class="material-symbols-outlined absolute left-3 top-1/2 -translate-y-1/2 text-gray-400">search</span>
+                                    <input id="searchKeyword"
+                                        class="form-input w-full rounded-lg text-text-light dark:text-text-dark border bg-white dark:bg-gray-800 h-14 pl-10 text-base"
+                                        placeholder="Search by keyword..." />
+                                </div>
+                            </label>
+
+                            <label class="flex flex-col flex-1">
+                                <p class="text-base font-medium leading-normal pb-2">Department</p>
+                                <div class="relative">
+                                    <span
+                                        class="material-symbols-outlined absolute left-3 top-1/2 -translate-y-1/2 text-gray-400">apartment</span>
+                                    <input id="searchDepartment"
+                                        class="form-input w-full rounded-lg text-text-light dark:text-text-dark border bg-white dark:bg-gray-800 h-14 pl-10 text-base"
+                                        placeholder="Filter by Department" />
+                                </div>
+                            </label>
+
+                            <label class="flex flex-col flex-1">
+                                <p class="text-base font-medium leading-normal pb-2">District</p>
+                                <div class="relative">
+                                    <span
+                                        class="material-symbols-outlined absolute left-3 top-1/2 -translate-y-1/2 text-gray-400">location_on</span>
+                                    <input id="searchDistrict"
+                                        class="form-input w-full rounded-lg text-text-light dark:text-text-dark border bg-white dark:bg-gray-800 h-14 pl-10 text-base"
+                                        placeholder="Filter by District" />
+                                </div>
+                            </label>
+
+                            <button id="searchBtn"
+                                class="w-full lg:w-auto flex items-center justify-center rounded-lg h-14 px-5 bg-primary text-white text-base font-bold hover:bg-opacity-90 transition-colors">
+                                <span>Search</span>
+                            </button>
+
+                        </div>
+                    </div>
+                </section> -->
+
+
+
+                <!-- Latest Jobs Section -->
+                <section class="w-full py-16 md:py-24">
+                    <div class="container mx-auto px-4 md:px-6">
+                        <h2 class="text-text-light dark:text-text-dark text-3xl font-bold tracking-tight mb-8">Latest
+                            Job Announcements</h2>
+                        <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
+                            <div
+                                class="rounded-xl border border-border-light dark:border-border-dark bg-white dark:bg-gray-900 shadow-sm p-6 flex flex-col justify-between hover:shadow-lg transition-shadow">
+                                <div class="mb-4">
+                                    <h3 class="text-lg font-bold text-primary">Assistant Warden Fisheries - BPS 9</h3>
+                                    <p class="text-sm text-text-light/80 dark:text-text-dark/80 mb-2">
+                                        Education &amp;
+                                        Livestock & Fisheries</p>
+                                    <div class="flex items-center text-sm text-text-light/80 dark:text-text-dark/80">
+                                        <i class="fa fa-users"></i>
+                                        <pre> Vacanies: <strong>15</strong></pre>
+                                    </div>
+                                    <div class="flex items-center text-sm text-text-light/80 dark:text-text-dark/80">
+                                        <i class="fa-solid fa-person-walking-luggage"></i>
+                                        <pre> Age Limit: : <strong>18 - 30 years</strong></pre>
+                                    </div>
+                                    <div class="flex items-center text-sm text-text-light/80 dark:text-text-dark/80">
+                                        <i class="fa-solid fa-graduation-cap"></i>
+                                        <pre> Qualification: : <strong>Graduation</strong></pre>
+                                    </div>
+                                </div>
+                                <div
+                                    class="flex justify-between items-center border-t border-border-light dark:border-border-dark pt-4 mt-auto">
+                                    <div class="text-sm">
+                                        <p class="font-semibold">Last Date:</p>
+                                        <p class="text-text-light/80 dark:text-text-dark/80">29 Nov 2025</p>
+                                    </div>
+                                    <a class="inline-flex items-center justify-center text-sm font-medium text-primary-light hover:underline"
+                                        href="https://sjp.gos.pk/available-jobs/107-0005-0001">
+                                        View Details
+                                        <span class="material-symbols-outlined text-base ml-1">arrow_forward</span>
+                                    </a>
+                                </div>
+                            </div>
+                            <div
+                                class="rounded-xl border border-border-light dark:border-border-dark bg-white dark:bg-gray-900 shadow-sm p-6 flex flex-col justify-between hover:shadow-lg transition-shadow">
+                                <div class="mb-4">
+                                    <h3 class="text-lg font-bold text-primary">Junior Scale Stenographer - BPS 14</h3>
+                                    <p class="text-sm text-text-light/80 dark:text-text-dark/80 mb-2">
+                                        Education &amp;
+                                        Livestock & Fisheries</p>
+                                    <div class="flex items-center text-sm text-text-light/80 dark:text-text-dark/80">
+                                        <i class="fa fa-users"></i>
+                                        <pre> Vacanies: <strong>6</strong></pre>
+                                    </div>
+                                    <div class="flex items-center text-sm text-text-light/80 dark:text-text-dark/80">
+                                        <i class="fa-solid fa-person-walking-luggage"></i>
+                                        <pre> Age Limit: : <strong>18 - 28 years</strong></pre>
+                                    </div>
+                                    <div class="flex items-center text-sm text-text-light/80 dark:text-text-dark/80">
+                                        <i class="fa-solid fa-graduation-cap"></i>
+                                        <pre> Qualification: : <strong>Graduation</strong></pre>
+                                    </div>
+                                </div>
+                                <div
+                                    class="flex justify-between items-center border-t border-border-light dark:border-border-dark pt-4 mt-auto">
+                                    <div class="text-sm">
+                                        <p class="font-semibold">Last Date:</p>
+                                        <p class="text-text-light/80 dark:text-text-dark/80">29 Nov 2025</p>
+                                    </div>
+                                    <a class="inline-flex items-center justify-center text-sm font-medium text-primary-light hover:underline"
+                                        href="https://sjp.gos.pk/available-jobs/107-0004-0001">
+                                        View Details
+                                        <span class="material-symbols-outlined text-base ml-1">arrow_forward</span>
+                                    </a>
+                                </div>
+                            </div>
+                            <div
+                                class="rounded-xl border border-border-light dark:border-border-dark bg-white dark:bg-gray-900 shadow-sm p-6 flex flex-col justify-between hover:shadow-lg transition-shadow">
+                                <div class="mb-4">
+                                    <h3 class="text-lg font-bold text-primary">Junior Clerk - BPS 11</h3>
+                                    <p class="text-sm text-text-light/80 dark:text-text-dark/80 mb-2">
+                                        Education &amp;
+                                        Livestock & Fisheries</p>
+                                    <div class="flex items-center text-sm text-text-light/80 dark:text-text-dark/80">
+                                        <i class="fa fa-users"></i>
+                                        <pre> Vacanies: <strong>37</strong></pre>
+                                    </div>
+                                    <div class="flex items-center text-sm text-text-light/80 dark:text-text-dark/80">
+                                        <i class="fa-solid fa-person-walking-luggage"></i>
+                                        <pre> Age Limit: : <strong>18 - 28 years</strong></pre>
+                                    </div>
+                                    <div class="flex items-center text-sm text-text-light/80 dark:text-text-dark/80">
+                                        <i class="fa-solid fa-graduation-cap"></i>
+                                        <pre> Qualification: : <strong>Graduation</strong></pre>
+                                    </div>
+                                </div>
+                                <div
+                                    class="flex justify-between items-center border-t border-border-light dark:border-border-dark pt-4 mt-auto">
+                                    <div class="text-sm">
+                                        <p class="font-semibold">Last Date:</p>
+                                        <p class="text-text-light/80 dark:text-text-dark/80">29 Nov 2025</p>
+                                    </div>
+                                    <a class="inline-flex items-center justify-center text-sm font-medium text-primary-light hover:underline"
+                                        href="https://sjp.gos.pk/available-jobs/107-0001-0001">
+                                        View Details
+                                        <span class="material-symbols-outlined text-base ml-1">arrow_forward</span>
+                                    </a>
+                                </div>
+                            </div>
+                            <div
+                                class="rounded-xl border border-border-light dark:border-border-dark bg-white dark:bg-gray-900 shadow-sm p-6 flex flex-col justify-between hover:shadow-lg transition-shadow">
+                                <div class="mb-4">
+                                    <h3 class="text-lg font-bold text-primary">Cook - BPS 5</h3>
+                                    <p class="text-sm text-text-light/80 dark:text-text-dark/80 mb-2">
+                                        Education &amp;
+                                        Livestock & Fisheries</p>
+                                    <div class="flex items-center text-sm text-text-light/80 dark:text-text-dark/80">
+                                        <i class="fa fa-users"></i>
+                                        <pre> Vacanies: <strong>1</strong></pre>
+                                    </div>
+                                    <div class="flex items-center text-sm text-text-light/80 dark:text-text-dark/80">
+                                        <i class="fa-solid fa-person-walking-luggage"></i>
+                                        <pre> Age Limit: : <strong>18 - 35 years</strong></pre>
+                                    </div>
+                                    <div class="flex items-center text-sm text-text-light/80 dark:text-text-dark/80">
+                                        <i class="fa-solid fa-graduation-cap"></i>
+                                        <pre> Qualification: : <strong>Middle Pass</strong></pre>
+                                    </div>
+                                </div>
+                                <div
+                                    class="flex justify-between items-center border-t border-border-light dark:border-border-dark pt-4 mt-auto">
+                                    <div class="text-sm">
+                                        <p class="font-semibold">Last Date:</p>
+                                        <p class="text-text-light/80 dark:text-text-dark/80">29 Nov 2025</p>
+                                    </div>
+                                    <a class="inline-flex items-center justify-center text-sm font-medium text-primary-light hover:underline"
+                                        href="https://sjp.gos.pk/available-jobs/107-0008-0001">
+                                        View Details
+                                        <span class="material-symbols-outlined text-base ml-1">arrow_forward</span>
+                                    </a>
+                                </div>
+                            </div>
+
+                            <div
+                                class="rounded-xl border border-border-light dark:border-border-dark bg-white dark:bg-gray-900 shadow-sm p-6 flex flex-col justify-between hover:shadow-lg transition-shadow">
+                                <div class="mb-4">
+                                    <h3 class="text-lg font-bold text-primary">Junior Clerk 11</h3>
+                                    <p class="text-sm text-text-light/80 dark:text-text-dark/80 mb-2">
+                                        Education &amp;
+                                        Livestock & Fisheries</p>
+                                    <div class="flex items-center text-sm text-text-light/80 dark:text-text-dark/80">
+                                        <i class="fa fa-users"></i>
+                                        <pre> Vacanies: <strong>504</strong></pre>
+                                    </div>
+                                    <div class="flex items-center text-sm text-text-light/80 dark:text-text-dark/80">
+                                        <i class="fa-solid fa-person-walking-luggage"></i>
+                                        <pre> Age Limit: : <strong>18 - 28 years</strong></pre>
+                                    </div>
+                                    <div class="flex items-center text-sm text-text-light/80 dark:text-text-dark/80">
+                                        <i class="fa-solid fa-graduation-cap"></i>
+                                        <pre> Qualification: : <strong>Middle Pass</strong></pre>
+                                    </div>
+                                </div>
+                                <div
+                                    class="flex justify-between items-center border-t border-border-light dark:border-border-dark pt-4 mt-auto">
+                                    <div class="text-sm">
+                                        <p class="font-semibold">Last Date:</p>
+                                        <p class="text-text-light/80 dark:text-text-dark/80">29 Nov 2025</p>
+                                    </div>
+                                    <a class="inline-flex items-center justify-center text-sm font-medium text-primary-light hover:underline"
+                                        href="https://sjp.gos.pk/available-jobs/155-0003-0001">
+                                        View Details
+                                        <span class="material-symbols-outlined text-base ml-1">arrow_forward</span>
+                                    </a>
+                                </div>
+                            </div>
+
+
+
+                        </div>
+                        <!-- Pagination -->
+
+                        <!-- <div id="jobContainer" class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6"></div> -->
+
+
+                        <nav aria-label="Pagination" class="flex items-center justify-center pt-12">
+                            <a class="p-2 mr-2 rounded-lg hover:bg-gray-200 dark:hover:bg-gray-700" href="#">
+                                <span class="material-symbols-outlined">chevron_left</span>
+                            </a>
+                            <a class="px-4 py-2 text-sm font-medium rounded-lg bg-primary-light/30 text-primary"
+                                href="#">1</a>
+                            <a class="px-4 py-2 text-sm font-medium rounded-lg hover:bg-gray-200 dark:hover:bg-gray-700"
+                                href="#">2</a>
+                            <a class="px-4 py-2 text-sm font-medium rounded-lg hover:bg-gray-200 dark:hover:bg-gray-700"
+                                href="#">3</a>
+                            <span class="px-4 py-2 text-sm font-medium">...</span>
+                            <a class="px-4 py-2 text-sm font-medium rounded-lg hover:bg-gray-200 dark:hover:bg-gray-700"
+                                href="#">10</a>
+                            <a class="p-2 ml-2 rounded-lg hover:bg-gray-200 dark:hover:bg-gray-700" href="#">
+                                <span class="material-symbols-outlined">chevron_right</span>
+                            </a>
+                        </nav>
+                    </div>
+                </section>
+            </main>
+            <!-- What Officials Say -->
+
+            <section class="py-16 ">
+                <div class="max-w-7xl mx-auto px-6 text-center">
+                    <h2 class="text-3xl sm:text-4xl font-extrabold text-gray-900 mb-12">
+                        HEAR WHAT OFFICIALS <span class="text-green-600">SAY</span>
+                    </h2>
+
+                    <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+                        <!-- Card 1 -->
+                        <div
+                            class="bg-white border border-gray-200 rounded-2xl shadow-sm p-8 hover:shadow-md transition">
+                            <div class="flex flex-col items-center text-center">
+                                <img src="./images/syedhaidershah.webp" alt="Mr. Syed Asif Hyder Shah"
+                                    class="w-20 h-20 rounded-full object-cover mb-4">
+                                <h3 class="text-lg font-bold text-gray-900">Mr. Syed Asif Hyder Shah</h3>
+                                <p class="text-sm text-gray-500 mb-4">Chief Secretary, Sindh</p>
+                                <span class="text-green-600 text-3xl mb-2">❝</span>
+                                <p class="text-gray-600 leading-relaxed">
+                                    The Sindh Job Portal reflects our commitment to transparency and merit-based
+                                    recruitment.
+                                    This initiative ensures equal opportunities through a fair and efficient hiring
+                                    process.
+                                </p>
+                            </div>
+                        </div>
+
+                        <!-- Card 2 -->
+                        <div
+                            class="bg-white border border-gray-200 rounded-2xl shadow-sm p-8 hover:shadow-md transition">
+                            <div class="flex flex-col items-center text-center">
+                                <img src="./images/noor.webp" alt="Mr. Noor Ahmed Samoo"
+                                    class="w-20 h-20 rounded-full object-cover mb-4">
+                                <h3 class="text-lg font-bold text-gray-900">Mr. Noor Ahmed Samoo</h3>
+                                <p class="text-sm text-gray-500 mb-4">
+                                    Secretary of Information, Science & Technology
+                                </p>
+                                <span class="text-green-600 text-3xl mb-2">❝</span>
+                                <p class="text-gray-600 leading-relaxed">
+                                    The Sindh Job Portal is a transformative initiative empowering job seekers and
+                                    employers alike,
+                                    paving the way for a transparent and prosperous workforce.
+                                </p>
+                            </div>
+                        </div>
+
+                        <!-- Card 3 -->
+                        <div
+                            class="bg-white border border-gray-200 rounded-2xl shadow-sm p-8 hover:shadow-md transition">
+                            <div class="flex flex-col items-center text-center">
+                                <img src="./images/asif.webp" alt="Prof. Dr. Asif Ahmed Shaikh"
+                                    class="w-20 h-20 rounded-full object-cover mb-4">
+                                <h3 class="text-lg font-bold text-gray-900">Prof. Dr. Asif Ahmed Shaikh</h3>
+                                <p class="text-sm text-gray-500 mb-4">Vice Chancellor, Sukkur IBA University</p>
+                                <span class="text-green-600 text-3xl mb-2">❝</span>
+                                <p class="text-gray-600 leading-relaxed">
+                                    Sukkur IBA University is proud to collaborate on the Sindh Job Portal — a system
+                                    designed to enhance
+                                    transparency and accessibility in government job recruitment.
+                                </p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+
+            <main class="flex-1 px-4 sm:px-6 lg:px-10 py-8 sm:py-12">
+                <div class="mx-auto max-w-7xl">
+                    <div class="flex flex-col items-center justify-center text-center gap-2 mb-10">
+                        <p
+                            class="text-4xl sm:text-5xl font-black leading-tight tracking-[-0.033em] text-gray-900 dark:text-white">
+                            Portal Visitor Statistics</p>
+                        <p
+                            class="text-base sm:text-lg font-normal leading-normal text-gray-500 dark:text-gray-400 max-w-2xl">
+                            See how many people are visiting the Sindh Job Portal daily. We believe in transparency and
+                            are happy to share our platform's activity.</p>
+                    </div>
+                    <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6 mb-8 sm:mb-10">
+                        <div
+                            class="flex flex-col gap-2 rounded-xl p-6 border border-gray-200 dark:border-gray-700/50 bg-white dark:bg-background-dark">
+                            <p id="visitorsToday class=" text-base font-medium leading-normal text-gray-600
+                                dark:text-gray-300">Visitors
+                                Today</p>
+                            <p id="visitorsToday class=" text-3xl font-bold leading-tight tracking-tight text-gray-900
+                                dark:text-white">
+                                <span id="dailyCount">0</span>
+                            </p>
+                            <div class="flex items-center gap-1">
+                                <span class="material-symbols-outlined text-base text-[#2E8B57]">trending_up</span>
+                                <p id="visitorsToday class=" text-sm font-medium leading-normal text-[#2E8B57]">+5.2%
+                                    from yesterday</p>
+                            </div>
+                        </div>
+                        <div
+                            class="flex flex-col gap-2 rounded-xl p-6 border border-gray-200 dark:border-gray-700/50 bg-white dark:bg-background-dark">
+                            <p class="text-base font-medium leading-normal text-gray-600 dark:text-gray-300">This Week
+                            </p>
+                            <p class="text-3xl font-bold leading-tight tracking-tight text-gray-900 dark:text-white">
+                                <span id="weeklyCount">0
+                            </p>
+                            <div class="flex items-center gap-1">
+                                <span class="material-symbols-outlined text-base text-[#2E8B57]">trending_up</span>
+                                <p class="text-sm font-medium leading-normal text-[#2E8B57]">+3.1% from last week</p>
+                            </div>
+                        </div>
+                        <div
+                            class="flex flex-col gap-2 rounded-xl p-6 border border-gray-200 dark:border-gray-700/50 bg-white dark:bg-background-dark">
+                            <p class="text-base font-medium leading-normal text-gray-600 dark:text-gray-300">This Month
+                            </p>
+                            <p class="text-3xl font-bold leading-tight tracking-tight text-gray-900 dark:text-white">
+                                3<span id="monthlyCount">0</span></p>
+                            <div class="flex items-center gap-1">
+                                <span class="material-symbols-outlined text-base text-[#2E8B57]">trending_up</span>
+                                <p class="text-sm font-medium leading-normal text-[#2E8B57]">+1.8% from last month</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </main>
+
+        </div>
+
+
+        </main>
+
+        <!-- Get In Touch -->
+        <section class="bg-white">
+            <div class="relative flex h-auto min-h-screen w-full flex-col group/design-root overflow-x-hidden">
+                <div class="layout-container flex h-full grow flex-col">
+                    <div class="px-4 sm:px-8 md:px-20 lg:px-40 flex flex-1 justify-center py-10 sm:py-20">
+                        <div class="layout-content-container flex flex-col max-w-6xl flex-1">
+                            <!-- Page Heading -->
+                            <div class="flex flex-col gap-3 p-4 text-center">
+                                <h1
+                                    class="text-[#111815] dark:text-white text-4xl md:text-5xl font-black leading-tight tracking-[-0.033em]">
+                                    Get in Touch</h1>
+                                <p
+                                    class="text-[#63887c] dark:text-gray-300 text-base md:text-lg font-normal leading-normal max-w-2xl mx-auto">
+                                    Have questions or need assistance? Reach out to the Sindh Job Portal support
+                                    team. We're here to help you with any inquiries.</p>
+                            </div>
+                            <div class="mt-12 grid grid-cols-1 lg:grid-cols-5 gap-12">
+                                <!-- Left Column: Contact Details -->
+                                <div class="lg:col-span-2 flex flex-col gap-8 p-4">
+                                    <div class="flex items-start gap-4">
+                                        <div
+                                            class="flex h-12 w-12 flex-shrink-0 items-center justify-center rounded-lg bg-primary/20 text-primary">
+                                            <span class="material-symbols-outlined">location_on</span>
+                                        </div>
+                                        <div>
+                                            <p
+                                                class="text-[#111815] dark:text-white text-base font-medium leading-normal">
+                                                Address</p>
+                                            <p
+                                                class="text-[#63887c] dark:text-gray-300 text-sm font-normal leading-normal mt-1">
+                                                Sindh Job Portal, Sukkur, Sindh, Pakistan</p>
+                                        </div>
+                                    </div>
+                                    <div class="flex items-start gap-4">
+                                        <div
+                                            class="flex h-12 w-12 flex-shrink-0 items-center justify-center rounded-lg bg-primary/20 text-primary">
+                                            <span class="material-symbols-outlined">call</span>
+                                        </div>
+                                        <div>
+                                            <p
+                                                class="text-[#111815] dark:text-white text-base font-medium leading-normal">
+                                                Phone</p>
+                                            <p
+                                                class="text-[#63887c] dark:text-gray-300 text-sm font-normal leading-normal mt-1">
+                                                +92-21-12345678</p>
+                                        </div>
+                                    </div>
+                                    <div class="flex items-start gap-4">
+                                        <div
+                                            class="flex h-12 w-12 flex-shrink-0 items-center justify-center rounded-lg bg-primary/20 text-primary">
+                                            <span class="material-symbols-outlined">mail</span>
+                                        </div>
+                                        <div>
+                                            <p
+                                                class="text-[#111815] dark:text-white text-base font-medium leading-normal">
+                                                Email</p>
+                                            <p
+                                                class="text-[#63887c] dark:text-gray-300 text-sm font-normal leading-normal mt-1">
+                                                support@sindhjobportal.gov.pk</p>
+                                        </div>
+                                    </div>
+                                    <div class="flex items-start gap-4">
+                                        <div
+                                            class="flex h-12 w-12 flex-shrink-0 items-center justify-center rounded-lg bg-primary/20 text-primary">
+                                            <span class="material-symbols-outlined">schedule</span>
+                                        </div>
+                                        <div>
+                                            <p
+                                                class="text-[#111815] dark:text-white text-base font-medium leading-normal">
+                                                Working Hours</p>
+                                            <p
+                                                class="text-[#63887c] dark:text-gray-300 text-sm font-normal leading-normal mt-1">
+                                                Monday - Friday, 9:00 AM - 5:00 PM</p>
+                                        </div>
+                                    </div>
+                                </div>
+                                <!-- Right Column: Contact Form -->
+                                <div
+                                    class="lg:col-span-3 bg-white dark:bg-background-dark/50 p-6 sm:p-8 rounded-xl shadow-sm border border-gray-200/50 dark:border-gray-700/50">
+                                    <form action="#" class="space-y-6" method="POST">
+                                        <div class="grid grid-cols-1 sm:grid-cols-2 gap-6">
+                                            <label class="flex flex-col flex-1">
+                                                <p
+                                                    class="text-[#111815] dark:text-white text-sm font-medium leading-normal pb-2">
+                                                    Full Name</p>
+                                                <input
+                                                    class="form-input flex w-full min-w-0 flex-1 resize-none overflow-hidden rounded-lg text-[#111815] dark:text-white focus:outline-0 focus:ring-2 focus:ring-primary/50 border border-[#dce5e2] dark:border-gray-700 bg-white dark:bg-background-dark h-12 placeholder:text-[#63887c] p-3 text-sm font-normal leading-normal"
+                                                    placeholder="Enter your full name" type="text" value="" />
+                                            </label>
+                                            <label class="flex flex-col flex-1">
+                                                <p
+                                                    class="text-[#111815] dark:text-white text-sm font-medium leading-normal pb-2">
+                                                    Email Address</p>
+                                                <input
+                                                    class="form-input flex w-full min-w-0 flex-1 resize-none overflow-hidden rounded-lg text-[#111815] dark:text-white focus:outline-0 focus:ring-2 focus:ring-primary/50 border border-[#dce5e2] dark:border-gray-700 bg-white dark:bg-background-dark h-12 placeholder:text-[#63887c] p-3 text-sm font-normal leading-normal"
+                                                    placeholder="Enter your email address" type="email" value="" />
+                                            </label>
+                                        </div>
+                                        <div>
+                                            <label class="flex flex-col flex-1">
+                                                <p
+                                                    class="text-[#111815] dark:text-white text-sm font-medium leading-normal pb-2">
+                                                    Subject</p>
+                                                <input
+                                                    class="form-input flex w-full min-w-0 flex-1 resize-none overflow-hidden rounded-lg text-[#111815] dark:text-white focus:outline-0 focus:ring-2 focus:ring-primary/50 border border-[#dce5e2] dark:border-gray-700 bg-white dark:bg-background-dark h-12 placeholder:text-[#63887c] p-3 text-sm font-normal leading-normal"
+                                                    placeholder="Enter the subject of your message" type="text"
+                                                    value="" />
+                                            </label>
+                                        </div>
+                                        <div>
+                                            <label class="flex flex-col w-full">
+                                                <p
+                                                    class="text-[#111815] dark:text-white text-sm font-medium leading-normal pb-2">
+                                                    Your Message</p>
+                                                <textarea
+                                                    class="form-textarea flex w-full min-w-0 flex-1 resize-y overflow-hidden rounded-lg text-[#111815] dark:text-white focus:outline-0 focus:ring-2 focus:ring-primary/50 border border-[#dce5e2] dark:border-gray-700 bg-white dark:bg-background-dark placeholder:text-[#63887c] p-3 text-sm font-normal leading-normal"
+                                                    placeholder="Write your message here..." rows="5"></textarea>
+                                            </label>
+                                        </div>
+                                        <div class="flex justify-end">
+                                            <button
+                                                class="flex items-center justify-center font-semibold text-white px-6 py-3 rounded-lg bg-primary hover:bg-opacity-90 focus:outline-none focus:ring-2 focus:ring-offset-2 focus:ring-primary"
+                                                type="submit">Send Message</button>
+                                        </div>
+                                    </form>
+                                </div>
+                            </div>
+                            <!-- Map Section -->
+                            <div class="mt-16 sm:mt-20">
+                                <div
+                                    class="w-full h-80 sm:h-96 rounded-xl overflow-hidden shadow-sm border border-gray-200/50 dark:border-gray-700/50">
+                                    <iframe allowfullscreen="" data-location="Sindh Secretariat" height="100%"
+                                        loading="lazy" referrerpolicy="no-referrer-when-downgrade"
+                                        src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3620.3703378502595!2d67.02772651500278!3d24.85121348405891!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3eb33e721c577009%3A0x6e9f5653b6b72e36!2sSindh%20Secretariat!5e0!3m2!1sen!2s!4v1678886543210!5m2!1sen!2s"
+                                        style="border:0;" width="100%"></iframe>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+
+        <!-- Footer -->
+        <!-- Footer Component -->
+        <footer class="footer-style">
+            <div class="container mx-auto max-w-6xl py-3">
+                <div class="flex flex-col md:flex-row justify-between items-center gap-6">
+                    <div class="flex items-center gap-4">
+                        <div class="">
+                            <img src="../images/colored-logo.png" alt="" width="120px">
+
+                        </div>
+                    </div>
+                    <p class="text-sm text-white dark:text-text-dark-secondary">
+                        © 2024 Government of Sindh. All rights reserved.
+                    </p>
+                    <div class="flex items-center gap-4 text-white dark:text-white">
+                        <a class="hover:text-primary-dark dark:hover:text-primary" href="#">Privacy Policy</a>
+                        <a class="hover:text-primary-dark dark:hover:text-primary" href="#">Terms of Service</a>
+                    </div>
+                </div>
+            </div>
+        </footer>
+    </div>
+    </div>
+
+    <button id="goTopBtn" class="fixed bottom-6 right-6 z-[9999] hidden bg-primary text-white p-3">
+        <i class="fa-solid fa-turn-up"></i>
+    </button>
+
+    <script>
+        const goTopBtn = document.getElementById("goTopBtn");
+
+        // Show button when scrolling down
+        window.addEventListener("scroll", function () {
+            if (window.scrollY > 200) {
+                goTopBtn.classList.remove("hidden", "opacity-0");
+                goTopBtn.classList.add("opacity-100");
+            } else {
+                goTopBtn.classList.add("hidden");
+            }
+        });
+
+        // Scroll to top smoothly
+        goTopBtn.addEventListener("click", function () {
+            window.scrollTo({
+                top: 0,
+                behavior: "smooth"
+            });
+        });
+    </script>
+
+
+    <!-- JS Section -->
+
+    <!-- Search JS -->
+    <script>
+        const API_URL = "http://localhost:5000/api/jobs"; // ✅ Adjust if needed
+        let allJobs = [];
+
+        // 🟢 Fetch all jobs initially
+        async function fetchJobs() {
+            try {
+                const res = await fetch(API_URL);
+                allJobs = await res.json();
+                renderJobs(allJobs);
+            } catch (err) {
+                console.error("Error fetching jobs:", err);
+            }
+        }
+
+        // 🔎 Filter logic
+        function filterJobs() {
+            const keyword = document.getElementById("searchKeyword").value.toLowerCase();
+            const department = document.getElementById("searchDepartment").value.toLowerCase();
+            const district = document.getElementById("searchDistrict").value.toLowerCase();
+
+            const filtered = allJobs.filter(job => {
+                return (
+                    (!keyword || job.JobTitle.toLowerCase().includes(keyword)) &&
+                    (!department || job.Department.toLowerCase().includes(department)) &&
+                    (!district || (job.District && job.District.toLowerCase().includes(district)))
+                );
+            });
+
+            renderJobs(filtered);
+        }
+
+        // 🎨 Display jobs dynamically
+        function renderJobs(jobs) {
+            const container = document.getElementById("jobContainer");
+            if (!container) return;
+
+            container.innerHTML = jobs.length
+                ? jobs.map(job => `
+      <div class="border p-4 rounded-lg bg-white dark:bg-gray-800 shadow-sm">
+        <h3 class="font-semibold text-lg">${job.JobTitle}</h3>
+        <p class="text-sm text-gray-500">Department: ${job.Department}</p>
+        <p class="text-sm text-gray-500">Posted: ${new Date(job.DatePosted).toLocaleDateString()}</p>
+        <p class="text-sm text-gray-500">Last Date: ${new Date(job.LastDate).toLocaleDateString()}</p>
+        ${job.DetailUrl ? `<a href="${job.DetailUrl}" target="_blank" class="text-primary font-medium mt-2 inline-block">Apply Now →</a>` : ""}
+      </div>
+    `).join("")
+                : `<p class="text-center text-gray-500">No jobs found.</p>`;
+        }
+
+        // 🧩 Event listener for Search button
+        document.getElementById("searchBtn").addEventListener("click", filterJobs);
+
+        // 🔄 Load jobs on page load
+        fetchJobs();
+    </script>
+
+
+    <!-- Job Fetch Js -->
+    <script>
+        async function fetchJobs() {
+            try {
+                const response = await fetch("http://localhost:5000/api/jobs");
+                const jobs = await response.json();
+
+                const container = document.getElementById("jobContainer");
+                container.innerHTML = ""; // Clear previous content
+
+                if (jobs.length === 0) {
+                    container.innerHTML = "<p class='text-gray-600'>No jobs available at the moment.</p>";
+                    return;
+                }
+
+                // Loop through jobs and create cards dynamically
+                jobs.forEach(job => {
+                    const card = document.createElement("div");
+                    card.className = "bg-white shadow-md p-4 rounded-md hover:shadow-lg transition";
+                    card.innerHTML = `
+          <h3 class="text-xl font-semibold text-green-700">${job.JobTitle}</h3>
+          <p class="text-gray-600 mb-2">${job.Department}</p>
+          <p class="text-gray-700">${job.DatePosted}</p>
+          <hr>
+          <p class="text-sm text-gray-500 mb-2">Last Date: ${new Date(job.LastDate).toLocaleDateString()}</p>
+          <a class="inline-flex items-center justify-center text-sm font-medium text-primary-light hover:underline" href="${job.ApplyLink || '#'}" target="_blank"> View Details
+            <span class="material-symbols-outlined text-base ml-1">arrow_forward</span>
+          </a>
+        `;
+                    container.appendChild(card);
+                });
+            } catch (error) {
+                console.error("Error fetching jobs:", error);
+                document.getElementById("jobContainer").innerHTML =
+                    "<p class='text-red-500'>Failed to load jobs.</p>";
+            }
+        }
+
+        // Fetch jobs on page load
+        document.addEventListener("DOMContentLoaded", fetchJobs);
+    </script>
+
+    <!-- Visit track -->
+    <script>
+        const VISITOR_API = "http://localhost:5000/api/visitor";
+        const STATS_API = "http://localhost:5000/api/visitor/stats";
+
+        // 🔹 Update visitor count on page load
+        async function recordVisit() {
+            try {
+                await fetch(VISITOR_API, { method: "POST" });
+            } catch (err) {
+                console.error("Visitor count update failed:", err);
+            }
+        }
+
+        // 🔹 Load visitor stats
+        async function loadStats() {
+            try {
+                const res = await fetch(STATS_API);
+                const data = await res.json();
+
+                document.getElementById("visitorsToday").innerText = data.Today;
+                document.getElementById("visitorsWeek").innerText = data.Week;
+                document.getElementById("visitorsMonth").innerText = data.Month;
+            } catch (err) {
+                console.error("Error loading stats:", err);
+            }
+        }
+
+        // 🔹 Trigger on load
+        recordVisit().then(loadStats);
+    </script>
+
+
+    <!-- ===== SCRIPT: place just before closing body tag ===== -->
+    <script>
+        const mobileMenuBtn = document.getElementById('mobileMenuBtn');
+        const mobileMenuCloseBtn = document.getElementById('mobileMenuCloseBtn');
+        const mobileMenu = document.getElementById('mobileMenu');
+
+        function openMobileMenu() {
+            mobileMenu.classList.remove('hidden', '-translate-y-full', 'opacity-0');
+            mobileMenu.classList.add('translate-y-0', 'opacity-100');
+            mobileMenu.setAttribute('aria-hidden', 'false');
+            mobileMenuBtn.setAttribute('aria-expanded', 'true');
+            // prevent background scroll
+            document.documentElement.style.overflow = 'hidden';
+            document.body.style.overflow = 'hidden';
+        }
+
+        function closeMobileMenu() {
+            mobileMenu.classList.remove('translate-y-0', 'opacity-100');
+            // keep it in DOM but visually hidden so transitions run
+            mobileMenu.classList.add('-translate-y-full', 'opacity-0');
+            mobileMenu.setAttribute('aria-hidden', 'true');
+            mobileMenuBtn.setAttribute('aria-expanded', 'false');
+            document.documentElement.style.overflow = '';
+            document.body.style.overflow = '';
+            // after transition, hide to remove from tab order
+            setTimeout(() => mobileMenu.classList.add('hidden'), 310);
+        }
+
+        // OPEN (stop propagation to avoid immediate document click)
+        mobileMenuBtn.addEventListener('click', (e) => {
+            e.stopPropagation();
+            // show immediately (remove hidden before animation)
+            mobileMenu.classList.remove('hidden');
+            // small timeout ensures transition runs
+            requestAnimationFrame(() => openMobileMenu());
+        });
+
+        // CLOSE BUTTON
+        mobileMenuCloseBtn.addEventListener('click', (e) => {
+            e.stopPropagation();
+            closeMobileMenu();
+        });
+
+        // SAFE: click outside to close
+        document.addEventListener('click', (e) => {
+            const menuOpen = mobileMenu.classList.contains('translate-y-0') && !mobileMenu.classList.contains('hidden');
+            if (menuOpen && !mobileMenu.contains(e.target) && !mobileMenuBtn.contains(e.target)) {
+                closeMobileMenu();
+            }
+        });
+
+        // ESC to close
+        document.addEventListener('keydown', (e) => {
+            if (e.key === 'Escape' && mobileMenu.classList.contains('translate-y-0')) closeMobileMenu();
+        });
+    </script>
+
+
+
+
+    <script src="./js/vistitors.js"></script>
+
+</body>
+
+</html>

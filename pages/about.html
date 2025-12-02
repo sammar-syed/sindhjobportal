@@ -1,0 +1,292 @@
+<!DOCTYPE html>
+
+<html lang="en">
+
+<head>
+  <meta charset="utf-8" />
+  <meta content="width=device-width, initial-scale=1.0" name="viewport" />
+  <title>About Us - Sindh Job Portal</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <link href="https://fonts.googleapis.com/css2?family=Public+Sans:wght@400;500;700;900&amp;display=swap"
+    rel="stylesheet" />
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined" rel="stylesheet" />
+  <style>
+    .material-symbols-outlined {
+      font-variation-settings: "FILL" 0, "wght" 400, "GRAD" 0, "opsz" 24;
+    }
+  </style>
+  <script id="tailwind-config">
+    tailwind.config = {
+      darkMode: "class",
+      theme: {
+        extend: {
+          colors: {
+            primary: "#17cf91",
+            "primary-dark": "#006A4E",
+            secondary: "#2E8B57",
+            "background-light": "#f6f8f7",
+            "background-dark": "#11211c",
+            "text-light-primary": "#111815",
+            "text-light-secondary": "#63887c",
+            "text-dark-primary": "#f6f8f7",
+            "text-dark-secondary": "#a0b8af",
+          },
+          fontFamily: {
+            display: ["Public Sans", "sans-serif"],
+          },
+          borderRadius: {
+            DEFAULT: "0.25rem",
+            lg: "0.5rem",
+            xl: "0.75rem",
+            full: "9999px",
+          },
+        },
+      },
+    };
+  </script>
+</head>
+
+<body
+  class="bg-background-light dark:bg-background-dark font-display text-text-light-primary dark:text-text-dark-primary">
+  <div class="relative flex h-auto min-h-screen w-full flex-col group/design-root overflow-x-hidden">
+    <div class="layout-container flex h-full grow flex-col">
+      <!-- TopNavBar Component -->
+      <!-- TopNavBar -->
+      <header
+        class="sticky top-0 z-50 flex items-center justify-between whitespace-nowrap border-b border-solid border-border-light dark:border-border-dark px-4 sm:px-10 py-3 bg-background-light/80 dark:bg-background-dark/80 backdrop-blur-sm">
+        <div class="flex items-center gap-4">
+          <div>
+            <img src="../images/logo.png" alt="" width="180px" >
+          </div>
+        </div>
+        <nav class="hidden lg:flex flex-1 justify-center gap-8">
+          <a class="text-text-light dark:text-text-dark text-sm font-medium leading-normal hover:text-primary transition-colors"
+            href="../index.html">Home</a>
+          <a class="text-text-light dark:text-text-dark text-sm font-medium leading-normal hover:text-primary transition-colors"
+            href="./all-jobs.html">All Latest Jobs</a>
+
+          <a class="text-text-light dark:text-text-dark text-sm font-medium leading-normal hover:text-primary transition-colors"
+            href="about.html">About</a>
+          <a class="text-text-light dark:text-text-dark text-sm font-medium leading-normal hover:text-primary transition-colors"
+            href="#">Contact</a>
+        </nav>
+        <div class="flex items-center gap-4">
+          <button
+            class="flex min-w-[84px] max-w-[480px] cursor-pointer items-center justify-center overflow-hidden rounded-lg h-10 px-4 bg-primary text-white text-sm font-bold leading-normal tracking-[0.015em] hover:bg-opacity-90 transition-colors">
+            <span class="truncate">Login</span>
+          </button>
+          <button class="lg:hidden p-2 rounded-md hover:bg-gray-200 dark:hover:bg-gray-700">
+            <span class="material-symbols-outlined">menu</span>
+          </button>
+        </div>
+      </header>
+      <main class="flex-1">
+        <div class="container mx-auto max-w-4xl px-4 py-12 sm:py-16 md:py-24">
+          <div class="layout-content-container flex flex-col gap-12 md:gap-16">
+            <!-- PageHeading Component -->
+            <div class="flex flex-wrap justify-center text-center gap-3">
+              <div class="flex w-full flex-col gap-4">
+                <p
+                  class="text-4xl font-black leading-tight tracking-[-0.033em] md:text-5xl text-primary-dark dark:text-primary">
+                  About Sindh Job Portal
+                </p>
+                <p class="text-lg font-normal leading-normal text-text-light-secondary dark:text-text-dark-secondary">
+                  Connecting Talent with Opportunities Across Sindh
+                </p>
+              </div>
+            </div>
+            <!-- BodyText Component -->
+            <p
+              class="text-base font-normal leading-relaxed text-center text-text-light-primary dark:text-text-dark-primary md:text-lg">
+              The Sindh Job Portal is the official, centralized platform
+              dedicated to providing verified job opportunities within the
+              government departments and institutions of Sindh. Our goal is to
+              create a transparent and accessible bridge between talented
+              individuals and meaningful public service careers.
+            </p>
+            <!-- ImageGrid Component -->
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-8 pt-8">
+              <div
+                class="flex flex-col gap-4 p-6 bg-white dark:bg-gray-800/50 rounded-xl border border-gray-200 dark:border-gray-800 shadow-sm">
+                <div class="w-full h-48 bg-center bg-no-repeat bg-cover rounded-lg"
+                  data-alt="Stylized illustration of a magnifying glass over a document, symbolizing transparency."
+                  style="
+                      background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuDgOBgdUCzdZe_FoLKMqqDXAP7rARUz0yTbNm5Ravygtt-53qPDBLytOl83XqeNlZheJTJxCC2tuDEdqaecbNdkJGpFLLTrOGZVr5LAa7M-T02ioGS-UP6kKjkl-6X5f9dK3n52F4PKy7_2FXeUFg_hIZT8KCsnavpIMq9IAACUhfJ4WcBtYdOq2ei9nuCFjdwiHjfWL68QhFYooCi1dmUcx9j4lD-5vueWcgb-rWuSSHhWGAqzOvmd9K7fpuYjk9gavR7g7PPLq_c');
+                    "></div>
+                <div>
+                  <p class="text-xl font-bold leading-normal text-primary-dark dark:text-primary">
+                    Our Mission
+                  </p>
+                  <p
+                    class="mt-2 text-base font-normal leading-normal text-text-light-secondary dark:text-text-dark-secondary">
+                    To ensure transparency, promote equal opportunity, and
+                    provide digital accessibility for all citizens seeking
+                    employment in the public sector.
+                  </p>
+                </div>
+              </div>
+              <div
+                class="flex flex-col gap-4 p-6 bg-white dark:bg-gray-800/50 rounded-xl border border-gray-200 dark:border-gray-800 shadow-sm">
+                <div class="w-full h-48 bg-center bg-no-repeat bg-cover rounded-lg"
+                  data-alt="Vector illustration of diverse professionals working together, symbolizing an empowered workforce."
+                  style="
+                      background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuDNXRejRmddkZ3BfoUl5A0C52CTUFPB9eupKSdhRwiKouRYc61mQQSls0fDeKnAIZ7UseGO3qtc1SDndxN_HI5JbUwTnGIkdGnENwwpiad1Gja2RS-Bb0IsdYoIxSsh13VeE12mA_g4dvB1jXsH48xxMW6RHSQ8vMKAlI58LERI-r_rTv5pAWanb3HHqJPOPCFpkbL4qzrbpkzSTwpHUFl1QB-6oMMig1kIExwjppln26cF8k_XV_3s7bFU-C8DF5sbivLW4QX5TE0');
+                    "></div>
+                <div>
+                  <p class="text-xl font-bold leading-normal text-primary-dark dark:text-primary">
+                    Our Vision
+                  </p>
+                  <p
+                    class="mt-2 text-base font-normal leading-normal text-text-light-secondary dark:text-text-dark-secondary">
+                    To empower Sindh's workforce and streamline public sector
+                    recruitment through a unified, efficient, and
+                    user-friendly digital platform.
+                  </p>
+                </div>
+              </div>
+            </div>
+            <!-- SectionHeader Component -->
+            <div class="text-center pt-8">
+              <h2 class="text-[28px] font-bold leading-tight tracking-[-0.015em] text-primary-dark dark:text-primary">
+                How It Works
+              </h2>
+              <p class="mt-2 text-text-light-secondary dark:text-text-dark-secondary">
+                A simple and transparent process to get you hired.
+              </p>
+            </div>
+            <!-- How It Works Section -->
+            <div class="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-4 gap-6 text-center">
+              <div class="flex flex-col items-center gap-3 p-4">
+                <div
+                  class="flex items-center justify-center size-16 rounded-full bg-secondary/10 dark:bg-secondary/20 text-secondary dark:text-primary">
+                  <span class="material-symbols-outlined text-3xl">person_add</span>
+                </div>
+                <h3 class="font-bold text-text-light-primary dark:text-text-dark-primary">
+                  Register &amp; Create Profile
+                </h3>
+                <p class="text-sm text-text-light-secondary dark:text-text-dark-secondary">
+                  Sign up easily and build a comprehensive professional
+                  profile.
+                </p>
+              </div>
+              <div class="flex flex-col items-center gap-3 p-4">
+                <div
+                  class="flex items-center justify-center size-16 rounded-full bg-secondary/10 dark:bg-secondary/20 text-secondary dark:text-primary">
+                  <span class="material-symbols-outlined text-3xl">search</span>
+                </div>
+                <h3 class="font-bold text-text-light-primary dark:text-text-dark-primary">
+                  Search for Verified Jobs
+                </h3>
+                <p class="text-sm text-text-light-secondary dark:text-text-dark-secondary">
+                  Browse through authentic job listings from various
+                  departments.
+                </p>
+              </div>
+              <div class="flex flex-col items-center gap-3 p-4">
+                <div
+                  class="flex items-center justify-center size-16 rounded-full bg-secondary/10 dark:bg-secondary/20 text-secondary dark:text-primary">
+                  <span class="material-symbols-outlined text-3xl">edit_document</span>
+                </div>
+                <h3 class="font-bold text-text-light-primary dark:text-text-dark-primary">
+                  Apply Online Securely
+                </h3>
+                <p class="text-sm text-text-light-secondary dark:text-text-dark-secondary">
+                  Submit your applications through our secure online portal.
+                </p>
+              </div>
+              <div class="flex flex-col items-center gap-3 p-4">
+                <div
+                  class="flex items-center justify-center size-16 rounded-full bg-secondary/10 dark:bg-secondary/20 text-secondary dark:text-primary">
+                  <span class="material-symbols-outlined text-3xl">monitoring</span>
+                </div>
+                <h3 class="font-bold text-text-light-primary dark:text-text-dark-primary">
+                  Track Application Status
+                </h3>
+                <p class="text-sm text-text-light-secondary dark:text-text-dark-secondary">
+                  Stay updated on the progress of your applications in
+                  real-time.
+                </p>
+              </div>
+            </div>
+            <!-- Partners Section -->
+            <div
+              class="bg-white dark:bg-gray-800/50 rounded-xl border border-gray-200 dark:border-gray-800 p-8 shadow-sm">
+              <h2
+                class="text-center text-[28px] font-bold leading-tight tracking-[-0.015em] text-primary-dark dark:text-primary">
+                Our Partners
+              </h2>
+              <p class="text-center mt-2 mb-8 text-text-light-secondary dark:text-text-dark-secondary">
+                Proudly supported by leading institutions to drive progress in
+                Sindh.
+              </p>
+              <div class="flex flex-wrap justify-center items-center gap-x-12 gap-y-8">
+                <img alt="Government of Sindh logo"
+                  class="h-12 w-auto object-contain filter grayscale hover:grayscale-0 transition-all dark:invert dark:hover:invert-0"
+                  data-alt="Government of Sindh Logo"
+                  src="https://lh3.googleusercontent.com/aida-public/AB6AXuCh-8RffhBUZQUSHFN5LfZi9t1zaAQPPy3vg0_9BXNrzbieDW2FczMbxVhn8tuv8HCx1jygiD-H1_Go_E6i6EIDDGwmT56l_cG0DAvFJJsH-LQvCdJYJmVrRoFtF7ED45PX48umX7PFAb7iA81XL1VyUK2i9Nud5QsdB_rinSwuuF2FUZLQq-lwNaLOZmF7Wtu8tZ3Pt0HxHNHJ2BmGTX2vZiUri10ezjEabq0JTJx-AhdhS1diVIEHgvcElMF6xAp-Z7OnT8qKlE8" />
+                <img alt="Sukkur IBA University logo"
+                  class="h-12 w-auto object-contain filter grayscale hover:grayscale-0 transition-all dark:invert dark:hover:invert-0"
+                  data-alt="Sukkur IBA University Logo"
+                  src="https://lh3.googleusercontent.com/aida-public/AB6AXuASmBtcLzJexGEpC4-uXPs-JkcAzJT3FP5Fb-3eJL88cl7_Cbd-xwjiz6sPVUBmiKk12GQeEQWyFE8IShJCwIUp26HqnWWIgCrr0IwVfLqkNyabtL5hUYVyKVUCeSXVGNgsGxjhm31wAWf1WfJfBzMC9t8KhozNDvlVf5xuzzMHpEivTbj5APfslPvifbPfRvjPysPHQ3sOJG7tanp0Tx7HxhMqz3DnM7vP89bWFbvBz-IcyZP48JHtfDieJpPnrwvWmEW6NLIxvlc" />
+                <img alt="Sindh Public Service Commission logo"
+                  class="h-12 w-auto object-contain filter grayscale hover:grayscale-0 transition-all dark:invert dark:hover:invert-0"
+                  data-alt="Sindh Public Service Commission Logo"
+                  src="https://lh3.googleusercontent.com/aida-public/AB6AXuBIKkFqfd3TYwDKwi-rvbjpm4XAxo9arDSD5X5C_eS8jw2FdsMwhHVdQWlM8LyUA4V6brND0U-s7tPFJX3ZYe0Rvd9wiM3vY5EXljLUhdH22EFYdsM7j2Ivv7CbaOrDaZN2gXuIZxBTEOaWUkIqi-bWzwAieaFf-8FJ7fe64tKebN0m_DmW_gpwGAXFTEVlbDzUbYN6YwT1WJHvhCkG2tK39w-QqHRA6lp469HitPI66DtWTx78iFsh0vihrzq1nEYHvhfGG7TmrX4" />
+                <img alt="Partner University logo"
+                  class="h-12 w-auto object-contain filter grayscale hover:grayscale-0 transition-all dark:invert dark:hover:invert-0"
+                  data-alt="Partner University Logo"
+                  src="https://lh3.googleusercontent.com/aida-public/AB6AXuA7_e5QkZlFeHZoa1CNpxZaeDls6DxaZZVawWfrEbNq6MMbyj1a-qaOXEbUzpGQuqXtFxmq-D1H2CDcKIpoEbHfBjqo-0Rs-lhYCuRg9UAzU3ymza-jt9h9FBir_VKEkg7Uy3LyrrDhzsxHmh1PazLj9i1inFyG7dBGz7RV6GGQGSvTxfGNHhzaR7QiYuFaL9BjXL7hZJDHgfIMnRR77DN0NX46xjm6_WJtN8QOeMULBa16_fIgB0dgyxGL7fTw_0_51tGFwZ9YACA" />
+              </div>
+            </div>
+            <!-- CTA Section -->
+            <div class="text-center bg-secondary/10 dark:bg-secondary/20 p-10 rounded-xl">
+              <h2 class="text-3xl font-bold text-primary-dark dark:text-primary">
+                Ready to Find Your Next Opportunity?
+              </h2>
+              <p class="mt-3 mb-6 max-w-xl mx-auto text-text-light-secondary dark:text-text-dark-secondary">
+                Join thousands of candidates who are building their careers in
+                public service. Explore jobs or create your profile today.
+              </p>
+              <div class="flex justify-center gap-4">
+                <button
+                  class="flex min-w-[84px] max-w-[480px] cursor-pointer items-center justify-center overflow-hidden rounded-lg h-12 px-6 bg-primary-dark text-white text-base font-bold leading-normal tracking-[0.015em] hover:bg-secondary transition-colors">
+                  <span class="truncate">Explore Jobs</span>
+                </button>
+                <button
+                  class="flex min-w-[84px] max-w-[480px] cursor-pointer items-center justify-center overflow-hidden rounded-lg h-12 px-6 bg-transparent border-2 border-primary-dark text-primary-dark dark:border-primary dark:text-primary text-base font-bold leading-normal tracking-[0.015em] hover:bg-primary-dark/10 dark:hover:bg-primary/10 transition-colors">
+                  <span class="truncate">Create Account</span>
+                </button>
+              </div>
+            </div>
+          </div>
+        </div>
+      </main>
+      <!-- Footer Component -->
+      <footer class="bg-gray-100 dark:bg-gray-900/50 border-t border-gray-200 dark:border-gray-800">
+        <div class="container mx-auto max-w-6xl px-4 py-8">
+          <div class="flex flex-col md:flex-row justify-between items-center gap-6">
+            <div class="flex items-center gap-4">
+              <div class="size-6 text-primary-dark dark:text-primary">
+                <svg fill="none" viewbox="0 0 48 48" xmlns="http://www.w3.org/2000/svg">
+                  <path d="M4 4H17.3334V17.3334H30.6666V30.6666H44V44H4V4Z" fill="currentColor"></path>
+                </svg>
+              </div>
+              <h2 class="text-base font-bold leading-tight text-text-light-primary dark:text-text-dark-primary">
+                Sindh Job Portal
+              </h2>
+            </div>
+            <p class="text-sm text-text-light-secondary dark:text-text-dark-secondary">
+              © 2024 Government of Sindh. All rights reserved.
+            </p>
+            <div class="flex items-center gap-4 text-text-light-secondary dark:text-text-dark-secondary">
+              <a class="hover:text-primary-dark dark:hover:text-primary" href="#">Privacy Policy</a>
+              <a class="hover:text-primary-dark dark:hover:text-primary" href="#">Terms of Service</a>
+            </div>
+          </div>
+        </div>
+      </footer>
+    </div>
+  </div>
+</body>
+
+</html>

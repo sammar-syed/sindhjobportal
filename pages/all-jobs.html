@@ -1,0 +1,469 @@
+<!DOCTYPE html>
+
+<html class="light" lang="en">
+
+<head>
+    <meta charset="utf-8" />
+    <meta content="width=device-width, initial-scale=1.0" name="viewport" />
+    <title>Sindh Job Portal - All Job Listings</title>
+    <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Public+Sans:wght@400;500;700;900&amp;display=swap"
+        rel="stylesheet" />
+    <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined" rel="stylesheet" />
+    <script>
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    colors: {
+                        "primary": "#17cf92", // Corrected primary color
+                        "background-light": "#f6f8f7",
+                        "background-dark": "#11211c",
+                        "text-light": "#111815",
+                        "text-dark": "#f0f4f3",
+                        "subtle-light": "#63887c",
+                        "subtle-dark": "#a0b5af",
+                        "surface-light": "#ffffff",
+                        "surface-dark": "#1a2c26",
+                        "border-light": "#f0f4f3",
+                        "border-dark": "#2a3f38"
+                    },
+                    fontFamily: {
+                        "display": ["Public Sans", "sans-serif"]
+                    },
+                    borderRadius: {
+                        "DEFAULT": "0.5rem",
+                        "lg": "0.75rem",
+                        "xl": "1rem",
+                        "full": "9999px"
+                    },
+                },
+            },
+        }
+    </script>
+    <style>
+        .material-symbols-outlined {
+            font-variation-settings:
+                'FILL' 0,
+                'wght' 400,
+                'GRAD' 0,
+                'opsz' 24;
+            font-size: 20px;
+        }
+    </style>
+</head>
+
+<body class="font-display bg-background-light dark:bg-background-dark text-text-light dark:text-text-dark">
+    <div class="relative flex h-auto min-h-screen w-full flex-col group/design-root overflow-x-hidden">
+        <!-- TopNavBar -->
+        <header
+            class="sticky top-0 z-50 flex items-center justify-between whitespace-nowrap border-b border-solid border-border-light dark:border-border-dark px-4 sm:px-10 py-3 bg-background-light/80  backdrop-blur-sm">
+            <div class="flex items-center gap-4">
+                <div>
+                    <img src="../images/logo.png" alt="" width="180px">
+                </div>
+            </div>
+            <nav class="hidden lg:flex flex-1 justify-center gap-8">
+                <a class="text-text-light dark:text-text-dark text-sm font-medium leading-normal hover:text-primary transition-colors"
+                    href="../index.html">Home</a>
+                <a class="text-text-light dark:text-text-dark text-sm font-medium leading-normal hover:text-primary transition-colors"
+                    href="./pages/about.html">About</a>
+                <a class="text-text-light dark:text-text-dark text-sm font-medium leading-normal hover:text-primary transition-colors"
+                    href="./pages/all-jobs.html">All Latest Jobs</a>
+
+                <a class="text-text-light dark:text-text-dark text-sm font-medium leading-normal hover:text-primary transition-colors"
+                    href="#">Contact</a>
+            </nav>
+            <div class="flex items-center gap-4">
+                <button
+                    class="flex min-w-[84px] max-w-[480px] cursor-pointer items-center justify-center overflow-hidden rounded-lg h-10 px-4 bg-primary text-white text-sm font-bold leading-normal tracking-[0.015em] hover:bg-opacity-90 transition-colors">
+                    <span class="truncate">Login</span>
+                </button>
+                <button class="lg:hidden p-2 rounded-md hover:bg-gray-200 dark:hover:bg-gray-700">
+                    <span class="material-symbols-outlined">menu</span>
+                </button>
+            </div>
+        </header>
+        <!-- Main Content -->
+        <main class="layout-container flex h-full grow flex-col">
+            <div class="container mx-auto px-4 py-8">
+                <!-- PageHeading Component -->
+                <div class="flex flex-wrap justify-between gap-4 pb-8">
+                    <div class="flex flex-col gap-2">
+                        <p class="text-4xl font-black leading-tight tracking-[-0.033em]">All Job Listings</p>
+                        <p class="text-subtle-light dark:text-subtle-dark text-base font-normal leading-normal">Browse
+                            all available job opportunities within the Sindh government.</p>
+                    </div>
+                </div>
+                <div class="flex flex-col lg:flex-row gap-8">
+                    <!-- Left Sidebar: Filter Panel -->
+                    <aside class="w-full lg:w-1/4 xl:w-1/5">
+                        <div
+                            class="sticky top-24 p-6 bg-surface-light dark:bg-surface-dark rounded-xl border border-border-light dark:border-border-dark flex flex-col gap-6">
+                            <h3 class="text-lg font-bold">Filter Jobs</h3>
+                            <!-- Keyword Search -->
+                            <div class="flex flex-col gap-2">
+                                <label class="text-sm font-medium" for="keyword-search">Keyword Search</label>
+                                <div class="relative">
+                                    <span
+                                        class="material-symbols-outlined absolute left-3 top-1/2 -translate-y-1/2 text-subtle-light dark:text-subtle-dark">search</span>
+                                    <input
+                                        class="w-full h-11 pl-10 pr-4 rounded-lg bg-background-light dark:bg-background-dark border border-border-light dark:border-border-dark focus:ring-2 focus:ring-primary/50 focus:border-primary transition"
+                                        id="keyword-search" placeholder="Job title, keyword..." type="text" />
+                                </div>
+                            </div>
+                            <!-- Department Dropdown -->
+                            <div class="flex flex-col gap-2">
+                                <label class="text-sm font-medium" for="department-select">Department</label>
+                                <select
+                                    class="w-full h-11 px-3 rounded-lg bg-background-light dark:bg-background-dark border border-border-light dark:border-border-dark focus:ring-2 focus:ring-primary/50 focus:border-primary transition"
+                                    id="department-select">
+                                    <option>All Departments</option>
+                                    <option>Health Department</option>
+                                    <option>Education Department</option>
+                                    <option>Finance Department</option>
+                                </select>
+                            </div>
+                            <!-- District Dropdown -->
+                            <div class="flex flex-col gap-2">
+                                <label class="text-sm font-medium" for="district-select">District</label>
+                                <select
+                                    class="w-full h-11 px-3 rounded-lg bg-background-light dark:bg-background-dark border border-border-light dark:border-border-dark focus:ring-2 focus:ring-primary/50 focus:border-primary transition"
+                                    id="district-select">
+                                    <option>All Districts</option>
+                                    <option>Karachi</option>
+                                    <option>Hyderabad</option>
+                                    <option>Sukkur</option>
+                                </select>
+                            </div>
+                            <!-- Date Posted Radio -->
+                            <div class="flex flex-col gap-3">
+                                <label class="text-sm font-medium">Date Posted</label>
+                                <div class="flex flex-col gap-2 text-sm">
+                                    <label class="flex items-center gap-2 cursor-pointer"><input checked=""
+                                            class="form-radio text-primary focus:ring-primary/50" name="date_posted"
+                                            type="radio" /> Any time</label>
+                                    <label class="flex items-center gap-2 cursor-pointer"><input
+                                            class="form-radio text-primary focus:ring-primary/50" name="date_posted"
+                                            type="radio" /> Past 24 hours</label>
+                                    <label class="flex items-center gap-2 cursor-pointer"><input
+                                            class="form-radio text-primary focus:ring-primary/50" name="date_posted"
+                                            type="radio" /> Past 7 days</label>
+                                    <label class="flex items-center gap-2 cursor-pointer"><input
+                                            class="form-radio text-primary focus:ring-primary/50" name="date_posted"
+                                            type="radio" /> Past 30 days</label>
+                                </div>
+                            </div>
+                            <!-- Action Buttons -->
+                            <div class="flex flex-col gap-3 pt-2">
+                                <button
+                                    class="flex w-full items-center justify-center rounded-lg h-11 px-4 bg-primary text-background-dark text-sm font-bold hover:opacity-90 transition-opacity">Apply
+                                    Filters</button>
+                                <button
+                                    class="flex w-full items-center justify-center rounded-lg h-11 px-4 bg-transparent border border-border-light dark:border-border-dark text-subtle-light dark:text-subtle-dark text-sm font-medium hover:bg-primary/10 transition-colors">Reset</button>
+                            </div>
+                        </div>
+                    </aside>
+                    <!-- Right Section: Job Listings -->
+                    <div class="w-full lg:w-3/4 xl:w-4/5">
+                        <!-- MetaText & SearchBar/Chips combined section -->
+                        <div class="flex flex-col sm:flex-row sm:items-center sm:justify-between gap-4 mb-6">
+                            <p class="text-subtle-light dark:text-subtle-dark text-sm font-normal">Showing 1-10 of 124
+                                jobs</p>
+                            <div class="flex items-center gap-2 text-sm">
+                                <span class="text-subtle-light dark:text-subtle-dark">Sort by:</span>
+                                <button
+                                    class="flex items-center gap-1 font-medium text-text-light dark:text-text-dark hover:text-primary dark:hover:text-primary transition-colors">
+                                    Relevance
+                                    <span class="material-symbols-outlined">expand_more</span>
+                                </button>
+                            </div>
+                        </div>
+                        <!-- Job Listing Cards -->
+                        <div id="jobCardsContainer" class="flex flex-col gap-4">
+                            <!-- Dynamic job cards will be injected here -->
+                        </div>
+
+                        <!-- <div class="flex flex-col gap-4">
+                            <div
+                                class="bg-surface-light dark:bg-surface-dark border border-border-light dark:border-border-dark rounded-xl p-6 flex flex-col sm:flex-row gap-6 hover:shadow-lg hover:border-primary/50 dark:hover:border-primary/50 transition-all duration-300">
+                                <div
+                                    class="flex-shrink-0 size-14 bg-primary/20 text-primary rounded-lg flex items-center justify-center">
+                                    <span class="material-symbols-outlined"
+                                        style="font-size: 32px;">local_hospital</span>
+                                </div>
+                                <div class="flex-grow">
+                                    <h3
+                                        class="text-lg font-bold hover:text-primary dark:hover:text-primary transition-colors cursor-pointer">
+                                        Medical Officer (BPS-17)</h3>
+                                    <div
+                                        class="flex flex-wrap items-center gap-x-4 gap-y-1 text-sm text-subtle-light dark:text-subtle-dark mt-1">
+                                        <div class="flex items-center gap-1.5"><span
+                                                class="material-symbols-outlined">apartment</span><span>Health
+                                                Department</span></div>
+                                        <div class="flex items-center gap-1.5"><span
+                                                class="material-symbols-outlined">location_on</span><span>Karachi</span>
+                                        </div>
+                                    </div>
+                                    <p class="mt-3 text-sm leading-relaxed">We are seeking a qualified Medical Officer
+                                        to join our team. The ideal candidate will be responsible for providing medical
+                                        care to patients...</p>
+                                </div>
+                                <div class="flex-shrink-0 flex flex-col items-start sm:items-end justify-between gap-4">
+                                    <button
+                                        class="w-full sm:w-auto flex min-w-[120px] items-center justify-center rounded-lg h-10 px-4 bg-primary text-background-dark text-sm font-bold hover:opacity-90 transition-opacity">View
+                                        Details</button>
+                                    <p class="text-xs text-subtle-light dark:text-subtle-dark whitespace-nowrap">Last
+                                        Date: 25 Dec, 2023</p>
+                                </div>
+                            </div>
+
+
+                            <div
+                                class="bg-surface-light dark:bg-surface-dark border border-border-light dark:border-border-dark rounded-xl p-6 flex flex-col sm:flex-row gap-6 hover:shadow-lg hover:border-primary/50 dark:hover:border-primary/50 transition-all duration-300">
+                                <div
+                                    class="flex-shrink-0 size-14 bg-primary/20 text-primary rounded-lg flex items-center justify-center">
+                                    <span class="material-symbols-outlined" style="font-size: 32px;">school</span>
+                                </div>
+                                <div class="flex-grow">
+                                    <h3
+                                        class="text-lg font-bold hover:text-primary dark:hover:text-primary transition-colors cursor-pointer">
+                                        High School Teacher (BPS-16)</h3>
+                                    <div
+                                        class="flex flex-wrap items-center gap-x-4 gap-y-1 text-sm text-subtle-light dark:text-subtle-dark mt-1">
+                                        <div class="flex items-center gap-1.5"><span
+                                                class="material-symbols-outlined">apartment</span><span>Education
+                                                Department</span></div>
+                                        <div class="flex items-center gap-1.5"><span
+                                                class="material-symbols-outlined">location_on</span><span>Hyderabad</span>
+                                        </div>
+                                    </div>
+                                    <p class="mt-3 text-sm leading-relaxed">Seeking an experienced and passionate High
+                                        School Teacher to educate students in various subjects. Strong classroom
+                                        management skills required.</p>
+                                </div>
+                                <div class="flex-shrink-0 flex flex-col items-start sm:items-end justify-between gap-4">
+                                    <button
+                                        class="w-full sm:w-auto flex min-w-[120px] items-center justify-center rounded-lg h-10 px-4 bg-primary text-background-dark text-sm font-bold hover:opacity-90 transition-opacity">View
+                                        Details</button>
+                                    <p class="text-xs text-subtle-light dark:text-subtle-dark whitespace-nowrap">Last
+                                        Date: 22 Dec, 2023</p>
+                                </div>
+                            </div>
+
+                            <div
+                                class="bg-surface-light dark:bg-surface-dark border border-border-light dark:border-border-dark rounded-xl p-6 flex flex-col sm:flex-row gap-6 hover:shadow-lg hover:border-primary/50 dark:hover:border-primary/50 transition-all duration-300">
+                                <div
+                                    class="flex-shrink-0 size-14 bg-primary/20 text-primary rounded-lg flex items-center justify-center">
+                                    <span class="material-symbols-outlined" style="font-size: 32px;">engineering</span>
+                                </div>
+                                <div class="flex-grow">
+                                    <h3
+                                        class="text-lg font-bold hover:text-primary dark:hover:text-primary transition-colors cursor-pointer">
+                                        Civil Engineer (BPS-17)</h3>
+                                    <div
+                                        class="flex flex-wrap items-center gap-x-4 gap-y-1 text-sm text-subtle-light dark:text-subtle-dark mt-1">
+                                        <div class="flex items-center gap-1.5"><span
+                                                class="material-symbols-outlined">apartment</span><span>Works &amp;
+                                                Services</span></div>
+                                        <div class="flex items-center gap-1.5"><span
+                                                class="material-symbols-outlined">location_on</span><span>Sukkur</span>
+                                        </div>
+                                    </div>
+                                    <p class="mt-3 text-sm leading-relaxed">Responsible for planning, designing, and
+                                        overseeing construction and maintenance of building structures and
+                                        infrastructure.</p>
+                                </div>
+                                <div class="flex-shrink-0 flex flex-col items-start sm:items-end justify-between gap-4">
+                                    <button
+                                        class="w-full sm:w-auto flex min-w-[120px] items-center justify-center rounded-lg h-10 px-4 bg-primary text-background-dark text-sm font-bold hover:opacity-90 transition-opacity">View
+                                        Details</button>
+                                    <p class="text-xs text-subtle-light dark:text-subtle-dark whitespace-nowrap">Last
+                                        Date: 20 Dec, 2023</p>
+                                </div>
+                            </div>
+
+
+                            <div
+                                class="bg-surface-light dark:bg-surface-dark border border-border-light dark:border-border-dark rounded-xl p-6 flex flex-col sm:flex-row gap-6 hover:shadow-lg hover:border-primary/50 dark:hover:border-primary/50 transition-all duration-300">
+                                <div
+                                    class="flex-shrink-0 size-14 bg-primary/20 text-primary rounded-lg flex items-center justify-center">
+                                    <span class="material-symbols-outlined" style="font-size: 32px;">badge</span>
+                                </div>
+                                <div class="flex-grow">
+                                    <h3
+                                        class="text-lg font-bold hover:text-primary dark:hover:text-primary transition-colors cursor-pointer">
+                                        Police Constable (BPS-07)</h3>
+                                    <div
+                                        class="flex flex-wrap items-center gap-x-4 gap-y-1 text-sm text-subtle-light dark:text-subtle-dark mt-1">
+                                        <div class="flex items-center gap-1.5"><span
+                                                class="material-symbols-outlined">apartment</span><span>Police
+                                                Department</span></div>
+                                        <div class="flex items-center gap-1.5"><span
+                                                class="material-symbols-outlined">location_on</span><span>Larkana</span>
+                                        </div>
+                                    </div>
+                                    <p class="mt-3 text-sm leading-relaxed">Join the police force to maintain law and
+                                        order, protect members of the public and their property, prevent crime, and
+                                        reduce the fear of crime.</p>
+                                </div>
+                                <div class="flex-shrink-0 flex flex-col items-start sm:items-end justify-between gap-4">
+                                    <button
+                                        class="w-full sm:w-auto flex min-w-[120px] items-center justify-center rounded-lg h-10 px-4 bg-primary text-background-dark text-sm font-bold hover:opacity-90 transition-opacity">View
+                                        Details</button>
+                                    <p class="text-xs text-subtle-light dark:text-subtle-dark whitespace-nowrap">Last
+                                        Date: 18 Dec, 2023</p>
+                                </div>
+                            </div>
+                        </div>  -->
+                        <!-- Pagination Component -->
+                        <div class="flex justify-center pt-8 mt-4">
+                            <nav aria-label="Pagination" class="flex items-center gap-2">
+                                <button
+                                    class="flex items-center justify-center size-9 rounded-lg border border-border-light dark:border-border-dark bg-surface-light dark:bg-surface-dark hover:bg-primary/10 transition-colors disabled:opacity-50 disabled:cursor-not-allowed"
+                                    disabled="">
+                                    <span class="material-symbols-outlined">chevron_left</span>
+                                </button>
+                                <button aria-current="page"
+                                    class="flex items-center justify-center size-9 rounded-lg border border-primary bg-primary text-background-dark text-sm font-bold">1</button>
+                                <button
+                                    class="flex items-center justify-center size-9 rounded-lg border border-border-light dark:border-border-dark bg-surface-light dark:bg-surface-dark hover:bg-primary/10 text-sm font-medium transition-colors">2</button>
+                                <button
+                                    class="flex items-center justify-center size-9 rounded-lg border border-border-light dark:border-border-dark bg-surface-light dark:bg-surface-dark hover:bg-primary/10 text-sm font-medium transition-colors">3</button>
+                                <span
+                                    class="flex items-center justify-center size-9 text-subtle-light dark:text-subtle-dark">...</span>
+                                <button
+                                    class="flex items-center justify-center size-9 rounded-lg border border-border-light dark:border-border-dark bg-surface-light dark:bg-surface-dark hover:bg-primary/10 text-sm font-medium transition-colors">12</button>
+                                <button
+                                    class="flex items-center justify-center size-9 rounded-lg border border-border-light dark:border-border-dark bg-surface-light dark:bg-surface-dark hover:bg-primary/10 transition-colors">
+                                    <span class="material-symbols-outlined">chevron_right</span>
+                                </button>
+                            </nav>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </main>
+        <!-- Footer -->
+        <footer
+            class="w-full mt-16 border-t border-border-light dark:border-border-dark bg-surface-light dark:bg-surface-dark">
+            <div class="container mx-auto px-4 py-8">
+                <div class="flex flex-col md:flex-row justify-between items-center gap-6">
+                    <p class="text-sm text-subtle-light dark:text-subtle-dark">© 2023 Government of Sindh. All rights
+                        reserved.</p>
+                    <div class="flex items-center gap-6">
+                        <a class="text-sm text-subtle-light dark:text-subtle-dark hover:text-primary dark:hover:text-primary transition-colors"
+                            href="#">Privacy Policy</a>
+                        <a class="text-sm text-subtle-light dark:text-subtle-dark hover:text-primary dark:hover:text-primary transition-colors"
+                            href="#">Contact Us</a>
+                    </div>
+                </div>
+            </div>
+        </footer>
+    </div>
+
+
+    <!-- Fetch Jobs -->
+    <script>
+        const API_URL = "http://localhost:5000/api/jobs"; // ✅ Update if different
+
+        // 🟢 Fetch jobs from backend
+        async function fetchJobs() {
+            try {
+                const res = await fetch(API_URL);
+                const data = await res.json();
+
+                console.log("Fetched jobs:", data); // 👀 Debug log
+
+                if (!data || data.length === 0) {
+                    document.getElementById("jobCardsContainer").innerHTML =
+                        `<p class="text-center text-gray-500">No jobs available.</p>`;
+                    return;
+                }
+
+                renderJobCards(data); // ✅ Use only this
+            } catch (err) {
+                console.error("Error fetching jobs:", err);
+                document.getElementById("jobCardsContainer").innerHTML =
+                    `<p class="text-center text-red-500">Error loading jobs.</p>`;
+            }
+        }
+
+
+        // 🎨 Render job cards
+        function renderJobCards(jobs) {
+            const container = document.getElementById("jobCardsContainer");
+            container.innerHTML = jobs.map(job => `
+        <div
+            class="bg-surface-light dark:bg-surface-dark border border-border-light dark:border-border-dark rounded-xl p-6 flex flex-col sm:flex-row gap-6 hover:shadow-lg hover:border-primary/50 dark:hover:border-primary/50 transition-all duration-300">
+            
+            <div class="flex-shrink-0 size-14 bg-primary/20 text-primary rounded-lg flex items-center justify-center">
+                <span class="material-symbols-outlined" style="font-size: 32px;">
+                    ${getIconForDepartment(job.Department)}
+                </span>
+            </div>
+            
+            <div class="flex-grow">
+                <h3 class="text-lg font-bold hover:text-primary dark:hover:text-primary transition-colors cursor-pointer">
+                    ${job.JobTitle}
+                </h3>
+                <div class="flex flex-wrap items-center gap-x-4 gap-y-1 text-sm text-subtle-light dark:text-subtle-dark mt-1">
+                    <div class="flex items-center gap-1.5">
+                        <span class="material-symbols-outlined">apartment</span>
+                        <span>${job.Department}</span>
+                    </div>
+                    ${job.District ? `
+                    <div class="flex items-center gap-1.5">
+                        <span class="material-symbols-outlined">location_on</span>
+                        <span>${job.City}</span>
+                    </div>` : ""}
+                </div>
+                <p class="mt-3 text-sm leading-relaxed">
+                    ${job.Description || "No description available for this job."}
+                </p>
+            </div>
+
+            <div class="flex-shrink-0 flex flex-col items-start sm:items-end justify-between gap-4">
+                ${job.DetailUrl ? `
+                <a href="${job.DetailUrl}" target="_blank"
+                    class="w-full sm:w-auto flex min-w-[120px] items-center justify-center rounded-lg h-10 px-4 bg-primary text-background-dark text-sm font-bold hover:opacity-90 transition-opacity">
+                    View Details
+                </a>` : `
+                <button disabled
+                    class="w-full sm:w-auto flex min-w-[120px] items-center justify-center rounded-lg h-10 px-4 bg-gray-400 text-background-dark text-sm font-bold cursor-not-allowed">
+                    Not Available
+                </button>`}
+
+                <p class="text-xs text-subtle-light dark:text-subtle-dark whitespace-nowrap">
+                    Last Date: ${formatDate(job.LastDate)}
+                </p>
+            </div>
+        </div>
+    `).join("");
+        }
+
+        // 🧩 Helper: Choose icon based on department
+        function getIconForDepartment(dept) {
+            if (!dept) return "work";
+            const d = dept.toLowerCase();
+            if (d.includes("health")) return "local_hospital";
+            if (d.includes("education")) return "school";
+            if (d.includes("works") || d.includes("engineer")) return "engineering";
+            if (d.includes("police")) return "badge";
+            return "work";
+        }
+
+        // 📅 Helper: Format date
+        function formatDate(dateString) {
+            if (!dateString) return "N/A";
+            const d = new Date(dateString);
+            return d.toLocaleDateString("en-GB", { day: "2-digit", month: "short", year: "numeric" });
+        }
+
+        // 🚀 Initialize
+        fetchJobs();
+    </script>
+
+</body>
+
+</html>

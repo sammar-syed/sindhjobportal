@@ -1,0 +1,404 @@
+<!DOCTYPE html>
+
+<html class="light" lang="en">
+
+<head>
+    <meta charset="utf-8" />
+    <meta content="width=device-width, initial-scale=1.0" name="viewport" />
+    <title>Sindh Job Portal Blog</title>
+    <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+    <link rel="stylesheet" href="../css/style.css">
+
+    <link href="https://fonts.googleapis.com/css2?family=Public+Sans:wght@400;500;700;900&amp;display=swap"
+        rel="stylesheet" />
+    <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined" rel="stylesheet" />
+    <script>
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    colors: {
+                        "primary": "#17cf91",
+                        "background-light": "#f6f8f7",
+                        "background-dark": "#11211c",
+                    },
+                    fontFamily: {
+                        "display": ["Public Sans", "sans-serif"]
+                    },
+                    borderRadius: {
+                        "DEFAULT": "0.25rem",
+                        "lg": "0.5rem",
+                        "xl": "0.75rem",
+                        "full": "9999px"
+                    },
+                },
+            },
+        }
+    </script>
+
+</head>
+
+<body class="bg-background-light dark:bg-background-dark font-display text-[#333333] dark:text-gray-200">
+    <div class="relative flex min-h-screen w-full flex-col group/design-root overflow-hidden">
+        <div class="layout-container flex h-full grow flex-col">
+            <!-- TOP NAV WRAPPER (sticky) -->
+            <div id="topNav"
+                class="bg-white sticky top-0 left-0 w-full z-50 border-b border-border-light dark:border-border-dark">
+                <div class="flex items-center justify-between px-4 sm:px-10 py-3 lg:py-4 lg:px-16">
+
+                    <!-- Logo -->
+                    <div class="flex items-center gap-4">
+                        <img src="../images/logo.png" alt="Logo" class="h-10 lg:h-12">
+                    </div>
+
+                    <!-- Desktop Navigation -->
+                    <nav class="hidden lg:flex flex-1 justify-center gap-8">
+                        <a href="../index.html"
+                            class="text-text-light dark:text-text-dark text-sm font-medium hover:text-primary transition-colors">Home</a>
+                        <a href="blog.html"
+                            class="text-text-light dark:text-text-dark text-sm font-medium hover:text-primary transition-colors">Sindh
+                            Job Portal Jobs 2025</a>
+                        <a href="#"
+                            class="text-text-light dark:text-text-dark text-sm font-medium hover:text-primary transition-colors">Spsc
+                            Jobs 2025</a>
+                        <a href="#"
+                            class="text-text-light dark:text-text-dark text-sm font-medium hover:text-primary transition-colors">Fpsc
+                            Jobs 2025</a>
+                        <a href="#"
+                            class="text-text-light dark:text-text-dark text-sm font-medium hover:text-primary transition-colors">STS
+                            Jobs 2025</a>
+                        <a href="../pages/all-jobs.html"
+                            class="text-text-light dark:text-text-dark text-sm font-medium hover:text-primary transition-colors">All
+                            Latest Jobs</a>
+                        <a href="../pages/about.html"
+                            class="text-text-light dark:text-text-dark text-sm font-medium hover:text-primary transition-colors">About</a>
+                        <a href="../pages/contact.html"
+                            class="text-text-light dark:text-text-dark text-sm font-medium hover:text-primary transition-colors">Contact</a>
+                    </nav>
+
+                    <!-- Desktop Login Button -->
+                    <div class="hidden lg:flex">
+                        <button
+                            class="flex items-center justify-center rounded-lg h-10 px-4 bg-primary text-white text-sm font-bold hover:bg-opacity-90 transition-colors">
+                            Login
+                        </button>
+                    </div>
+
+                    <!-- Mobile Hamburger Button -->
+                    <button id="mobileMenuBtn" aria-expanded="false" aria-controls="mobileMenu"
+                        class="lg:hidden p-2 rounded-md hover:bg-gray-200 dark:hover:bg-gray-700">
+                        <span class="material-symbols-outlined">menu</span>
+                    </button>
+
+                </div>
+            </div>
+
+            <!-- ===== Place this MOBILE MENU OUTSIDE the sticky wrapper (put it near end of body) ===== -->
+            <div id="mobileMenu"
+                class="fixed inset-0 z-[2147483647] hidden bg-background-light dark:bg-background-dark transform -translate-y-full opacity-0 transition-transform duration-300 ease-in-out overflow-auto"
+                aria-hidden="true" role="dialog" aria-modal="true">
+
+                <!-- Top Row: Logo + Close Button -->
+                <div
+                    class="flex items-center justify-between px-4 py-3 border-b border-border-light dark:border-border-dark">
+                    <img src="./images/logo.png" alt="Logo" class="h-10">
+                    <button id="mobileMenuCloseBtn" class="p-2 rounded-md hover:bg-gray-200 dark:hover:bg-gray-700"
+                        aria-label="Close menu">
+                        <span class="material-symbols-outlined">close</span>
+                    </button>
+                </div>
+
+                <!-- Menu Items -->
+                <nav class="flex flex-col px-4 py-4 gap-4">
+                    <a href="index.html"
+                        class="text-text-light dark:text-text-dark text-sm font-medium hover:text-primary transition-colors">Home</a>
+                    <a href="./pages/blog.html"
+                        class="text-text-light dark:text-text-dark text-sm font-medium hover:text-primary transition-colors">Sindh
+                        Job Portal Jobs 2025</a>
+                    <a href="./pages/blog.html"
+                        class="text-text-light dark:text-text-dark text-sm font-medium hover:text-primary transition-colors">Spsc
+                        Jobs 2025</a>
+                    <a href="./pages/blog.html"
+                        class="text-text-light dark:text-text-dark text-sm font-medium hover:text-primary transition-colors">Fpsc
+                        Jobs 2025</a>
+                    <a href="./pages/blog.html"
+                        class="text-text-light dark:text-text-dark text-sm font-medium hover:text-primary transition-colors">STS
+                        Jobs 2025</a>
+                    <a href="./pages/all-jobs.html"
+                        class="text-text-light dark:text-text-dark text-sm font-medium hover:text-primary transition-colors">All
+                        Latest Jobs</a>
+                    <a href="./pages/about.html"
+                        class="text-text-light dark:text-text-dark text-sm font-medium hover:text-primary transition-colors">About</a>
+                    <a href="./pages/contact.html"
+                        class="text-text-light dark:text-text-dark text-sm font-medium hover:text-primary transition-colors">Contact</a>
+
+                    <button
+                        class="flex items-center justify-center rounded-lg h-10 px-4 bg-primary text-white text-sm font-bold hover:bg-opacity-90 transition-colors mt-2">
+                        Login
+                    </button>
+                </nav>
+            </div>
+            <main class="w-full max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-10">
+                <!-- Page Heading -->
+                <div class="flex flex-wrap justify-between gap-3 p-4 mb-8">
+                    <div class="flex min-w-72 flex-col gap-3">
+                        <h1
+                            class="text-[#111815] dark:text-white text-4xl font-black leading-tight tracking-[-0.033em]">
+                            Sindh Job Portal Blog</h1>
+                        <p class="text-gray-500 dark:text-gray-400 text-base font-normal leading-normal">Your source for
+                            news, updates, and career advice.</p>
+                    </div>
+                </div>
+                <div class="grid grid-cols-1 lg:grid-cols-3 gap-12">
+                    <!-- Main Content Area -->
+                    <div class="lg:col-span-2 space-y-12">
+                        <!-- Blog Post Card 1 -->
+                        <div class="flex flex-col group">
+                            <div class="bg-center bg-no-repeat aspect-video bg-cover rounded-xl w-full mb-6"
+                                data-alt="Abstract green and white geometric pattern for a blog post header"
+                                style="background-image: url('../images/job+adv.jfif');">
+                            </div>
+                            <h2
+                                class="text-3xl font-bold tracking-tight text-[#111815] dark:text-white group-hover:text-primary dark:group-hover:text-primary transition-colors">
+                                How to Write a Winning Resume in 2025</h2>
+                            <div class="flex items-center gap-4 text-sm text-gray-500 dark:text-gray-400 mt-3 mb-4">
+                                <span>By Admin</span>
+                                <span>•</span>
+                                <span>June 15, 2024</span>
+                            </div>
+                            <p class="text-gray-600 dark:text-gray-300 leading-relaxed">Discover the essential tips and
+                                modern strategies for crafting a resume that stands out to recruiters and hiring
+                                managers in today's competitive job market. We cover everything from formatting to
+                                keyword optimization.</p>
+                            <a class="inline-flex items-center gap-2 mt-6 text-primary font-bold"
+                                href="./resume-building.html">
+                                Read More
+                                <span class="material-symbols-outlined">arrow_forward</span>
+                            </a>
+                        </div>
+                        <!-- Blog Post Card 2 -->
+                        <div class="flex flex-col group">
+                            <div class="bg-center bg-no-repeat aspect-video bg-cover rounded-xl w-full mb-6"
+                                data-alt="Two people shaking hands in a professional office setting"
+                                style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuAallJCUc72DWvhG61qAEoGS-q26m5As-7kZq0y1XeFmlucCopWbbtMeoZA1jk8PO5-4N28PorcXx2qT-OvszB9YjwTMhQdwrim4SoTZ4GNjoxSK6adQX-J8erwp34Jq-DPvGPNoGercgnnLqfWezAVNSpL5prMxQga1ZKFluzKuuvjg1qghDf0pzm0RKn02NUFUS7krgzY4YsHpAMJYhr0bUOCcMi28UUlkTMMyIGxTptV0TU0ix2gEvIgx2qQEdUCYmPogLCCx4k');">
+                            </div>
+                            <h2
+                                class="text-3xl font-bold tracking-tight text-[#111815] dark:text-white group-hover:text-primary dark:group-hover:text-primary transition-colors">
+                                Navigating Government Job Interviews: A Comprehensive Guide</h2>
+                            <div class="flex items-center gap-4 text-sm text-gray-500 dark:text-gray-400 mt-3 mb-4">
+                                <span>By Jane Doe</span>
+                                <span>•</span>
+                                <span>June 10, 2024</span>
+                            </div>
+                            <p class="text-gray-600 dark:text-gray-300 leading-relaxed">Government job interviews can be
+                                different from those in the private sector. Learn about the common formats, typical
+                                questions, and how to best prepare yourself for success.</p>
+                            <a class="inline-flex items-center gap-2 mt-6 text-primary font-bold" href="#">
+                                Read More
+                                <span class="material-symbols-outlined">arrow_forward</span>
+                            </a>
+                        </div>
+                        <!-- Blog Post Card 3 -->
+                        <div class="flex flex-col group">
+                            <div class="bg-center bg-no-repeat aspect-video bg-cover rounded-xl w-full mb-6"
+                                data-alt="A person working on a laptop with charts and graphs on the screen"
+                                style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuA-uh4fPtS-LR2sN5P-rdwD9MXgOD20jlNGPvk8uJFf19Tz8GU-OAjc1YoiCHKlBGgml9R7CNZkKmm9OAZXkkSAS1mFaZKZNovnDlcy0XsME65Zq4Wd0wSxYj20DqR2H8p8dfCRSm7iSFl76f97LnKofMgi-aYQTq-HaGJeld-ytRSsxSFmvUzmOgXyrIPySqNm2RAb5cXRjIFZw48g2WSr5Nzc_PIlxboZNVqjclnY2eAVcxZQ46u7-pfOZCxESicvilPZMEp1RWs');">
+                            </div>
+                            <h2
+                                class="text-3xl font-bold tracking-tight text-[#111815] dark:text-white group-hover:text-primary dark:group-hover:text-primary transition-colors">
+                                Top In-Demand Skills in Sindh's Public Sector</h2>
+                            <div class="flex items-center gap-4 text-sm text-gray-500 dark:text-gray-400 mt-3 mb-4">
+                                <span>By John Smith</span>
+                                <span>•</span>
+                                <span>June 5, 2024</span>
+                            </div>
+                            <p class="text-gray-600 dark:text-gray-300 leading-relaxed">Stay ahead of the curve by
+                                understanding which skills are most sought after in the public sector. This article
+                                breaks down the technical and soft skills you need to develop for a successful
+                                government career.</p>
+                            <a class="inline-flex items-center gap-2 mt-6 text-primary font-bold" href="#">
+                                Read More
+                                <span class="material-symbols-outlined">arrow_forward</span>
+                            </a>
+                        </div>
+                        <!-- Pagination -->
+                        <div class="flex items-center justify-center pt-8">
+                            <nav aria-label="Pagination" class="flex items-center gap-2">
+                                <a class="flex items-center justify-center size-10 rounded-lg text-gray-500 hover:bg-gray-200 dark:hover:bg-gray-800 dark:text-gray-400"
+                                    href="#">
+                                    <span class="material-symbols-outlined">chevron_left</span>
+                                </a>
+                                <a class="flex items-center justify-center size-10 rounded-lg text-white bg-primary font-bold"
+                                    href="#">1</a>
+                                <a class="flex items-center justify-center size-10 rounded-lg text-gray-700 dark:text-gray-300 hover:bg-gray-200 dark:hover:bg-gray-800"
+                                    href="#">2</a>
+                                <a class="flex items-center justify-center size-10 rounded-lg text-gray-700 dark:text-gray-300 hover:bg-gray-200 dark:hover:bg-gray-800"
+                                    href="#">3</a>
+                                <a class="flex items-center justify-center size-10 rounded-lg text-gray-500 hover:bg-gray-200 dark:hover:bg-gray-800 dark:text-gray-400"
+                                    href="#">
+                                    <span class="material-symbols-outlined">chevron_right</span>
+                                </a>
+                            </nav>
+                        </div>
+                    </div>
+                    <!-- Sidebar -->
+                    <aside class="lg:col-span-1 space-y-8">
+                        <!-- Search Bar -->
+                        <div>
+                            <label class="flex flex-col min-w-40 h-12 w-full">
+                                <div
+                                    class="flex w-full flex-1 items-stretch rounded-lg h-full bg-gray-100 dark:bg-gray-800">
+                                    <div class="text-gray-500 dark:text-gray-400 flex items-center justify-center pl-4">
+                                        <span class="material-symbols-outlined">search</span>
+                                    </div>
+                                    <input
+                                        class="form-input flex w-full min-w-0 flex-1 resize-none overflow-hidden rounded-lg text-[#111815] dark:text-white focus:outline-0 focus:ring-0 border-none bg-transparent h-full placeholder:text-gray-500 dark:placeholder:text-gray-400 px-2 text-base font-normal leading-normal"
+                                        placeholder="Search articles..." value="" />
+                                </div>
+                            </label>
+                        </div>
+                        <!-- Categories -->
+                        <div
+                            class="bg-white dark:bg-gray-900/50 p-6 rounded-xl border border-gray-200 dark:border-gray-800">
+                            <h3
+                                class="text-[#111815] dark:text-white text-lg font-bold leading-tight tracking-[-0.015em] mb-4">
+                                Categories</h3>
+                            <ul class="space-y-1">
+                                <li>
+                                    <a class="flex items-center gap-4 px-4 py-3 rounded-lg hover:bg-primary/20 dark:hover:bg-primary/20 transition-colors"
+                                        href="#">
+                                        <div
+                                            class="text-gray-600 dark:text-gray-300 flex items-center justify-center rounded-lg shrink-0 size-10">
+                                            <span class="material-symbols-outlined">work</span>
+                                        </div>
+                                        <p
+                                            class="text-[#111815] dark:text-gray-200 text-base font-medium leading-normal flex-1 truncate">
+                                            Career Advice</p>
+                                    </a>
+                                </li>
+                                <li>
+                                    <a class="flex items-center gap-4 px-4 py-3 rounded-lg hover:bg-primary/20 dark:hover:bg-primary/20 transition-colors"
+                                        href="#">
+                                        <div
+                                            class="text-gray-600 dark:text-gray-300 flex items-center justify-center rounded-lg shrink-0 size-10">
+                                            <span class="material-symbols-outlined">corporate_fare</span>
+                                        </div>
+                                        <p
+                                            class="text-[#111815] dark:text-gray-200 text-base font-medium leading-normal flex-1 truncate">
+                                            Government Notices</p>
+                                    </a>
+                                </li>
+                                <li>
+                                    <a class="flex items-center gap-4 px-4 py-3 rounded-lg hover:bg-primary/20 dark:hover:bg-primary/20 transition-colors"
+                                        href="#">
+                                        <div
+                                            class="text-gray-600 dark:text-gray-300 flex items-center justify-center rounded-lg shrink-0 size-10">
+                                            <span class="material-symbols-outlined">mic</span>
+                                        </div>
+                                        <p
+                                            class="text-[#111815] dark:text-gray-200 text-base font-medium leading-normal flex-1 truncate">
+                                            Interview Tips</p>
+                                    </a>
+                                </li>
+                                <li>
+                                    <a class="flex items-center gap-4 px-4 py-3 rounded-lg hover:bg-primary/20 dark:hover:bg-primary/20 transition-colors"
+                                        href="#">
+                                        <div
+                                            class="text-gray-600 dark:text-gray-300 flex items-center justify-center rounded-lg shrink-0 size-10">
+                                            <span class="material-symbols-outlined">article</span>
+                                        </div>
+                                        <p
+                                            class="text-[#111815] dark:text-gray-200 text-base font-medium leading-normal flex-1 truncate">
+                                            Resume Writing</p>
+                                    </a>
+                                </li>
+                            </ul>
+                        </div>
+                        <!-- Recent Posts -->
+                        <div
+                            class="bg-white dark:bg-gray-900/50 p-6 rounded-xl border border-gray-200 dark:border-gray-800">
+                            <h3
+                                class="text-[#111815] dark:text-white text-lg font-bold leading-tight tracking-[-0.015em] mb-4">
+                                Recent Posts</h3>
+                            <div class="space-y-4">
+                                <a class="block group" href="#">
+                                    <p
+                                        class="font-semibold text-gray-800 dark:text-gray-200 group-hover:text-primary dark:group-hover:text-primary transition-colors">
+                                        How to Write a Winning Resume in 2025</p>
+                                    <p class="text-sm text-gray-500 dark:text-gray-400 mt-1">June 15, 2024</p>
+                                </a>
+                                <a class="block group" href="#">
+                                    <p
+                                        class="font-semibold text-gray-800 dark:text-gray-200 group-hover:text-primary dark:group-hover:text-primary transition-colors">
+                                        Navigating Government Job Interviews</p>
+                                    <p class="text-sm text-gray-500 dark:text-gray-400 mt-1">June 10, 2024</p>
+                                </a>
+                                <a class="block group" href="#">
+                                    <p
+                                        class="font-semibold text-gray-800 dark:text-gray-200 group-hover:text-primary dark:group-hover:text-primary transition-colors">
+                                        Top In-Demand Skills in Sindh's Public Sector</p>
+                                    <p class="text-sm text-gray-500 dark:text-gray-400 mt-1">June 5, 2024</p>
+                                </a>
+                            </div>
+                        </div>
+                    </aside>
+                </div>
+            </main>
+            <!-- Footer -->
+            <footer class="bg-gray-100 dark:bg-gray-900/50 mt-16 border-t border-gray-200 dark:border-gray-800">
+                <div class="max-w-7xl mx-auto py-12 px-4 sm:px-6 lg:px-8">
+                    <div class="grid grid-cols-2 md:grid-cols-4 gap-8">
+                        <div class="col-span-2 md:col-span-1">
+                            <div class="flex items-center gap-3 text-[#111815] dark:text-white">
+                                <div class="size-6 text-primary">
+                                    <svg fill="none" viewbox="0 0 48 48" xmlns="http://www.w3.org/2000/svg">
+                                        <path d="M4 4H17.3334V17.3334H30.6666V30.6666H44V44H4V4Z" fill="currentColor">
+                                        </path>
+                                    </svg>
+                                </div>
+                                <h2 class="text-lg font-bold">Sindh Job Portal</h2>
+                            </div>
+                            <p class="mt-4 text-sm text-gray-500 dark:text-gray-400">Your official source for public
+                                sector employment opportunities in Sindh.</p>
+                        </div>
+                        <div>
+                            <h3 class="text-sm font-semibold text-gray-900 dark:text-white tracking-wider uppercase">
+                                Quick Links</h3>
+                            <ul class="mt-4 space-y-2">
+                                <li><a class="text-base text-gray-500 dark:text-gray-400 hover:text-gray-900 dark:hover:text-white"
+                                        href="#">Jobs</a></li>
+                                <li><a class="text-base text-gray-500 dark:text-gray-400 hover:text-gray-900 dark:hover:text-white"
+                                        href="#">Blog</a></li>
+                                <li><a class="text-base text-gray-500 dark:text-gray-400 hover:text-gray-900 dark:hover:text-white"
+                                        href="#">About Us</a></li>
+                            </ul>
+                        </div>
+                        <div>
+                            <h3 class="text-sm font-semibold text-gray-900 dark:text-white tracking-wider uppercase">
+                                Support</h3>
+                            <ul class="mt-4 space-y-2">
+                                <li><a class="text-base text-gray-500 dark:text-gray-400 hover:text-gray-900 dark:hover:text-white"
+                                        href="#">Contact Us</a></li>
+                                <li><a class="text-base text-gray-500 dark:text-gray-400 hover:text-gray-900 dark:hover:text-white"
+                                        href="#">FAQ</a></li>
+                                <li><a class="text-base text-gray-500 dark:text-gray-400 hover:text-gray-900 dark:hover:text-white"
+                                        href="#">Privacy Policy</a></li>
+                            </ul>
+                        </div>
+                        <div>
+                            <h3 class="text-sm font-semibold text-gray-900 dark:text-white tracking-wider uppercase">
+                                Follow Us</h3>
+                            <div class="flex mt-4 space-x-6">
+                                <!-- Social media icons would go here -->
+                            </div>
+                        </div>
+                    </div>
+                    <div class="mt-8 border-t border-gray-200 dark:border-gray-700 pt-8 text-center">
+                        <p class="text-base text-gray-400">© 2024 Government of Sindh. All rights reserved.</p>
+                    </div>
+                </div>
+            </footer>
+        </div>
+</body>
+
+</html>

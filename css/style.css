@@ -1,0 +1,58 @@
+#goTopBtn {
+    transition: opacity 0.3s ease
+}
+
+.material-symbols-outlined {
+    font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24
+}
+
+.footer-style {
+    background-color: #054a05 !important
+}
+
+.bg-banner {
+    position: relative;
+    background-image: url('../images/banner-bg.png');
+    background-size: cover;
+    background-position: center
+}
+
+.bg-banner::before {
+    content: "";
+    top: 0;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    background-color: rgb(102 51 153 / .5)
+}
+
+.social-container {
+    display: flex;
+    justify-content: space-between;
+    background-color: green
+}
+
+.social-links {
+    margin-left: 45px
+}
+
+.social-links a {
+    color: #fff
+}
+
+.slideDown {
+    position: relative;
+    border-radius: 4px;
+    animation: slideIn 4s alternate;
+    animation-iteration-count: infinite
+}
+
+@keyframes slideIn {
+    from {
+        bottom: 0
+    }
+
+    to {
+        bottom: 20px
+    }
+}
